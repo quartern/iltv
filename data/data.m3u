@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-11-30 12:49
+# Last updated: 2026-11-30 13:09
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -154,6 +154,9 @@ https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2257912/LIBCODE
 #EXTINF:5745 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/cache/kan1080689/poster" group-title="11 News - Latest shows",שלוש עם קרן רפאלי לנץ | 23.07.26
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2228456/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 
+#EXTINF:3328 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1740907374/uploads/2025/904485212.webp" group-title="13 News - Latest shows",מוריה וברקו 30.11.26 - התכנית המלאה
+https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ht34k36u/flavorIds/1_0z2jc5uh,1_48kfpqsr,1_0zysz9mg,1_57ui10z8,1_tuztniju,1_7m817o0o/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
+
 #EXTINF:2773 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1714908062/uploads/2024/904043233.jpg" group-title="13 News - Latest shows",שיחת היום 30.11.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_pjjylgsl/flavorIds/1_d3g5kvfw,1_jhcm7zg3,1_9okyina5,1_z3c01moz,1_e75d2cvj,1_kvlc5lsq/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
@@ -168,9 +171,6 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_k60cju
 
 #EXTINF:2299 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1762690887/uploads/2025/904840631.webp" group-title="13 News - Latest shows",אזור בחירה 29.11.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_vlt9seoy/flavorIds/1_vfxynvr4,1_3zj7ztoe,1_3iujdhn2,1_u1wn4gp6,1_ecqmol13,1_1ytmigsg/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
-
-#EXTINF:3230 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1740907374/uploads/2025/904485212.webp" group-title="13 News - Latest shows",מוריה וברקו 29.11.26 - התכנית המלאה
-https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_dlcihc31/flavorIds/1_bwsfe1pr,1_hwkris3z,1_737n74wn,1_s7ip1913,1_aob9hm9f,1_8atoeyrp/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
 #EXTINF:4253 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1738415994/uploads/2025/904443479.jpg" group-title="13 News - Latest shows",מהדורת השבת 28.11.26 - המהדורה המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_tfbs8lel/flavorIds/1_ed85re8n/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
@@ -436,8 +436,11 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ur3zop
 #EXTINF:3672 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1788981411/uploads/2026/905352315.jpg" group-title="Reshet 13 Specials",המקור VOD | פרק 7: שיטת בבצ'יק
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_moqixs87/flavorIds/1_l26buezy,1_g7463vvi,1_tauacrrw,1_duzt1q5j,1_harrny57,1_g73kjb9h/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
-#EXTINF:0 tvg-logo="https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",שבע עם קרן מרציאנו: 30.11.26 [live]
+#EXTINF:0 tvg-logo="https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה המרכזית: 30.11.26 [live]
 https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai
+
+#EXTINF:2507 tvg-logo="https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",שבע עם קרן מרציאנו: 30.11.26
+https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Seven_With_Keren/22757859/22757859_noAdds/22757859_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:3145 tvg-logo="https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",שש עם עודד בן עמי: 30.11.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/six_with/22757858/22757858_noAdds/22757858_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
@@ -447,9 +450,6 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recordi
 
 #EXTINF:5540 tvg-logo="https://img.mako.co.il/2024/03/27/MahadoraMokdemet_X5_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",מהדורת היום: 30.11.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadurat_hayom_2026/22757856/22757856_noAdds/22757856_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
-
-#EXTINF:1687 tvg-logo="https://img.mako.co.il/2026/11/29/Mahadura_Merkazit_291126_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה המרכזית: 29.11.26
-https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/11/20mahadurafull_vtr2_n20261129_v1/20mahadurafull_vtr2_n20261129_v1_,850,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:4502 tvg-logo="https://img.mako.co.il/2026/11/28/Hadshot_Sof_Hashavua_281126_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",חדשות סוף השבוע: 28.11.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/11/20dana_vtr2_n20261128_v1/20dana_vtr2_n20261128_v1_,850,.mp4.csmil/master.m3u8?rv=akamai
@@ -529,8 +529,8 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 #EXTINF:3655 tvg-logo="https://img.mako.co.il/2026/11/12/Bizman_Sheavadetem_111126_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: אושן 11 גרסת צפון קוריאה
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/November/Bizman_Sheavadetem_111126_VOD_ANU548/Bizman_Sheavadetem_111126_VOD_ANU548_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
-#EXTINF:01:04:08 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71551726579.jpg" group-title="i24 Hebrew - Latest shows",מדד גלבוע 30-11-26
-https://i24israel-aws.vod.immergo.tv/transcoded/b04136ee-418f-4ad9-b20e-cd37dc3ddca7/hls/master.m3u8
+#EXTINF:01:04:08 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71551726579.jpg" group-title="i24 Hebrew - Latest shows",מדד גלבוע 30-11-26
+https://i24israel.vod.immergo.tv/i24israel/transcoded/b04136ee-418f-4ad9-b20e-cd37dc3ddca7/hls/master.m3u8
 
 #EXTINF:00:17:23 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71550355990.jpg" group-title="i24 Hebrew - Latest shows",מהדורת חמש 30-11-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/8840d1b6-78b9-4852-b979-3b48148215f8/hls/master.m3u8
