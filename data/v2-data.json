@@ -651,6 +651,19 @@
       "Name": "13 News - Latest shows",
       "Items": [
         {
+          "Title": "היום שהיה 01.12.26 - התכנית המלאה",
+          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1749117440/uploads/2025/904611810.jpg",
+          "StreamerId": "1_q03e62k3",
+          "Date": "2026-12-01 23:59:02",
+          "EpisodeUrl": "https://13tv.co.il/item/vod/news/on-this-day/episodes/u5d1b-905494989/",
+          "Duration": 1548,
+          "ShortDescriptionLine1": "On This Day",
+          "ShortDescriptionLine2": "2026-12-01 23:59:02",
+          "StreamUrls": [
+            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_q03e62k3/flavorIds/1_7nokbyju,1_3a2vupmf,1_f885gvb5,1_opoy3n02,1_20xv8d45,1_0t7be9v0/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
+          ]
+        },
+        {
           "Title": "המהדורה המרכזית 01.12.26 - המהדורה המלאה",
           "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1738416226/uploads/2025/904443488.jpg",
           "StreamerId": "1_k1wssweh",
@@ -713,19 +726,6 @@
           "ShortDescriptionLine2": "2026-12-01 17:59:29",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_qkz9kqjp/flavorIds/1_my4lit5y,1_ze8ldcy1/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
-          ]
-        },
-        {
-          "Title": "היום שהיה 30.11.26 - התכנית המלאה",
-          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1749117440/uploads/2025/904611810.jpg",
-          "StreamerId": "1_a51l9rjo",
-          "Date": "2026-11-30 23:59:29",
-          "EpisodeUrl": "https://13tv.co.il/allshows/series/294/season/1/4750797/",
-          "Duration": 1273,
-          "ShortDescriptionLine1": "",
-          "ShortDescriptionLine2": "2026-11-30 23:59:29",
-          "StreamUrls": [
-            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_a51l9rjo/flavorIds/1_p38j6ad5,1_ih1p1qen,1_f79u5me6,1_5k60bf9t,1_ip7axo6q/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
           ]
         },
         {
@@ -2313,15 +2313,28 @@
         {
           "Title": "מהדורת 15 01-12-26",
           "StreamerId": "6b0f3681d8c89393da25d0b3",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71592198525.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71592198525.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b0f3681d8c89393da25d0b3",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/8d5ff016-01f2-41ad-9bb9-fc9e8901739b/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/8d5ff016-01f2-41ad-9bb9-fc9e8901739b/hls/master.m3u8"
           ],
           "Date": "2026-12-01T21:05:05Z",
           "Duration": "01:49:00",
           "ShortDescriptionLine1": "Edition 15 01-12-26",
           "ShortDescriptionLine2": "2026-12-01T21:05:05Z"
+        },
+        {
+          "Title": "מדברים חדשות 01-12-26",
+          "StreamerId": "6b0f3356d8c89393da25c946",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71591864218.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b0f3356d8c89393da25c946",
+          "StreamUrls": [
+            "https://i24israel-aws.vod.immergo.tv/transcoded/f2ffec46-98ff-4f5b-97c6-73b7dd761537/hls/master.m3u8"
+          ],
+          "Date": "2026-12-01T20:51:34Z",
+          "Duration": "01:59:14",
+          "ShortDescriptionLine1": "Talking news 01-12-26",
+          "ShortDescriptionLine2": "2026-12-01T20:51:34Z"
         },
         {
           "Title": "הישראלים 30-11-26",
@@ -2387,19 +2400,6 @@
           "Duration": "00:48:05",
           "ShortDescriptionLine1": "7 Nadav Elimelech 11-29-26",
           "ShortDescriptionLine2": "2026-11-29T21:34:04Z"
-        },
-        {
-          "Title": "מדברים חדשות 29-11-26",
-          "StreamerId": "6b0c96e561649e9fe35bb7f6",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71523454334.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b0c96e561649e9fe35bb7f6",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/4cc25cfa-681a-4212-a1cb-49c76aee8228/hls/master.m3u8"
-          ],
-          "Date": "2026-11-29T21:19:33Z",
-          "Duration": "01:59:05",
-          "ShortDescriptionLine1": "Talking news 29-11-26",
-          "ShortDescriptionLine2": "2026-11-29T21:19:33Z"
         },
         {
           "Title": "מגזין השבת 28-11-26",
