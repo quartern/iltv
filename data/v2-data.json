@@ -651,13 +651,26 @@
       "Name": "13 News - Latest shows",
       "Items": [
         {
+          "Title": "מוריה וברקו 01.12.26 - התכנית המלאה",
+          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1740907374/uploads/2025/904485212.webp",
+          "StreamerId": "1_ud76oiem",
+          "Date": "2026-12-01 19:34:44",
+          "EpisodeUrl": "https://13tv.co.il/allshows/series/675/season/1/4755791/",
+          "Duration": 3392,
+          "ShortDescriptionLine1": "",
+          "ShortDescriptionLine2": "2026-12-01 19:34:44",
+          "StreamUrls": [
+            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ud76oiem/flavorIds/1_fw3nsajj,1_em3hap5u,1_a8zszj3f,1_05ztq7ve,1_w2h5yinh,1_u30wdnvg/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
+          ]
+        },
+        {
           "Title": "שיחת היום 01.12.26 - התכנית המלאה",
           "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1714908062/uploads/2024/904043233.jpg",
           "StreamerId": "1_pyezalva",
           "Date": "2026-12-01 19:18:08",
-          "EpisodeUrl": "https://13tv.co.il/item/vod/news/todays-talk/episodes/fl0hh-905494065/",
+          "EpisodeUrl": "https://13tv.co.il/allshows/series/546/season/1/4755787/",
           "Duration": 2791,
-          "ShortDescriptionLine1": "Todays Talk",
+          "ShortDescriptionLine1": "",
           "ShortDescriptionLine2": "2026-12-01 19:18:08",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_pyezalva/flavorIds/1_wwp6157r,1_hgpswhto,1_5j86zjfp,1_ptz1vpxc,1_vymnuno2,1_a5qh4505/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
@@ -713,19 +726,6 @@
           "ShortDescriptionLine2": "2026-11-30 20:47:02",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_bbeie285/flavorIds/1_gmlasc6a,1_ne9l8kp6,1_d8xlmu0b,1_ub7g17a7,1_55ug3yn4,1_jdqax557/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
-          ]
-        },
-        {
-          "Title": "מוריה וברקו 30.11.26 - התכנית המלאה",
-          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1740907374/uploads/2025/904485212.webp",
-          "StreamerId": "1_ht34k36u",
-          "Date": "2026-11-30 19:32:36",
-          "EpisodeUrl": "https://13tv.co.il/allshows/series/675/season/1/4749112/",
-          "Duration": 3328,
-          "ShortDescriptionLine1": "",
-          "ShortDescriptionLine2": "2026-11-30 19:32:36",
-          "StreamUrls": [
-            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ht34k36u/flavorIds/1_0z2jc5uh,1_48kfpqsr,1_0zysz9mg,1_57ui10z8,1_tuztniju,1_7m817o0o/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
           ]
         },
         {
@@ -1866,19 +1866,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "שבע עם קרן מרציאנו: 01.12.26 [live]",
+          "Title": "שבע עם קרן מרציאנו: 01.12.26",
           "Poster": "https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Seven_With_Keren/22871534/22871534_noAdds/22871534_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "8e2198a844032a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/economy-2026/c8454a0057c02a10/VOD-8e2198a844032a1026.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-01T18:58:44+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 01.12.26 [live]"
+          "Live": false,
+          "Duration": 2379,
+          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 01.12.26"
         },
         {
           "Title": "שש עם עודד בן עמי: 01.12.26",
@@ -1896,13 +1895,13 @@
         },
         {
           "Title": "חמש עם רפי רשף: 01.12.26",
-          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "Poster": "https://img.mako.co.il/2026/12/01/Hamesh_011226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/hamesh_rafi_2026/22871532/22871532_noAdds/22871532_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "bcdb98a844032a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-bcdb98a844032a1026.htm",
-          "ShortDescriptionLine2": "Today's events",
+          "ShortDescriptionLine2": "The road to the government was paved: negotiations were completed in the Izenkot bloc",
           "Date": "2026-12-01T16:55:02+02:00",
           "Live": false,
           "Duration": 2627,
@@ -2054,20 +2053,6 @@
           "ShortDescriptionLine1": "The morning news with Niv Raskin: What is happening with the unity government?"
         },
         {
-          "Title": "בזמן שעבדתם: ריאיון בלעדי עם וינוד קוסלה",
-          "Poster": "https://img.mako.co.il/2026/11/30/Bizman_Sheavadetem_011226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_011226_VOD_uiu858/Bizman_Sheavadetem_011226_VOD_uiu858_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "6d92bbcf79ed1a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "/mako-vod-podcasts/while_you_work-s1/VOD-6d92bbcf79ed1a1026.htm",
-          "ShortDescriptionLine2": "Vinod Kosla talks about money, chaos and meaning",
-          "Date": "2026-12-01T00:44:22+02:00",
-          "Live": false,
-          "Duration": 1923,
-          "ShortDescriptionLine1": "While you worked: an exclusive interview with Vinod Kosla"
-        },
-        {
           "Title": "אברי ושרקי: ברוך בן יגאל",
           "Poster": "https://img.mako.co.il/2026/12/01/Avri_Sherki_301126_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -2124,20 +2109,6 @@
           "ShortDescriptionLine1": "The Escape: The End You Didn't Imagine"
         },
         {
-          "Title": "בזמן שעבדתם: כמה שיאים נשברו השבוע?",
-          "Poster": "https://img.mako.co.il/2026/11/25/Bizman_Sheavadetem_251126_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/November/Bizman_Sheavadetem_251126_VOD/Bizman_Sheavadetem_251126_VOD_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "a002bbcf79ed1a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "/mako-vod-podcasts/while_you_work-s1/VOD-a002bbcf79ed1a1026.htm",
-          "ShortDescriptionLine2": "A particularly stormy week in the world of technology",
-          "Date": "2026-11-26T00:09:24+02:00",
-          "Live": false,
-          "Duration": 3674,
-          "ShortDescriptionLine1": "While you were working: how many records were broken this week?"
-        },
-        {
           "Title": "ארץ נהדרת: מנכ״ל אנבידיה מגיע",
           "Poster": "https://img.mako.co.il/2026/11/25/Eretz_Nehederet_06_251126_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -2164,20 +2135,6 @@
           "Live": false,
           "Duration": 5050,
           "ShortDescriptionLine1": "Ofira Ohana Seri: Will Trump decide on war?"
-        },
-        {
-          "Title": "בזמן שעבדתם: פרשת ג'נסן הואנג",
-          "Poster": "https://img.mako.co.il/2026/11/19/Bizman_Sheavadetem_191126_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/November/Bizman_Sheavadetem_181126_VOD/Bizman_Sheavadetem_181126_VOD_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "0a49280764ab1a10VgnVCM100000700a10acRCRD",
-          "EpisodeUrl": "/mako-vod-podcasts/while_you_work-s1/VOD-0a49280764ab1a1027.htm",
-          "ShortDescriptionLine2": "Huang Bang: Money, power and power struggles at Nvidia",
-          "Date": "2026-11-19T00:10:15+02:00",
-          "Live": false,
-          "Duration": 3537,
-          "ShortDescriptionLine1": "While You Worked: The Jensen Huang Affair"
         },
         {
           "Title": "רוקדים עם כוכבים: הריקוד הראשון: חלק 3",
