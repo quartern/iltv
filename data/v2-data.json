@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "חמש עם רפי רשף: 03.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "Title": "שש עם עודד בן עמי: 03.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "dbe7afc2dca32a10VgnVCM100000830b320aRCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-dbe7afc2dca32a1032.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-03T17:55:32+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Six with Oded Ben Ami: 03.12.26 [live]"
+        },
+        {
+          "Title": "חמש עם רפי רשף: 03.12.26",
+          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/hamesh_rafi_2026/22871591/22871591_noAdds/22871591_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "58d8327c8da32a10VgnVCM100000830b320aRCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-58d8327c8da32a1032.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-03T16:55:17+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 03.12.26 [live]"
+          "Live": false,
+          "Duration": 2239,
+          "ShortDescriptionLine1": "Five with Rafi Reshef: 03.12.26"
         },
         {
           "Title": "מהדורת היום: 03.12.26",
@@ -1921,20 +1935,6 @@
           "Live": false,
           "Duration": 2272,
           "ShortDescriptionLine1": "Seven with the Marciano Foundation: 02.12.26"
-        },
-        {
-          "Title": "שש עם עודד בן עמי: 02.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/02/Shesh_021226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/18oded_vtr2_n20261202_v1/18oded_vtr2_n20261202_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "01c1e1fa8a532a10VgnVCM100000830b320aRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-01c1e1fa8a532a1032.htm",
-          "ShortDescriptionLine2": "Eisenkot's decisive moments",
-          "Date": "2026-12-02T17:56:00+02:00",
-          "Live": false,
-          "Duration": 2985,
-          "ShortDescriptionLine1": "Six with Oded Ben Ami: 02.12.26"
         },
         {
           "Title": "חדשות סוף השבוע: 28.11.26",
@@ -2311,6 +2311,19 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "מהדורת 15 03-12-26",
+          "StreamerId": "6b11837c623a8133292b746e",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71652848148.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b11837c623a8133292b746e",
+          "StreamUrls": [
+            "https://i24israel-aws.vod.immergo.tv/transcoded/7322a2f8-58ad-4863-82a4-39897367a025/hls/master.m3u8"
+          ],
+          "Date": "2026-12-03T14:58:04Z",
+          "Duration": "01:51:20",
+          "ShortDescriptionLine1": "Edition 15 03-12-26",
+          "ShortDescriptionLine2": "2026-12-03T14:58:04Z"
+        },
+        {
           "Title": "מדברים חדשות 03-12-26",
           "StreamerId": "6b1173aac05737316eaea176",
           "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71651228679.jpg",
@@ -2387,19 +2400,6 @@
           "Duration": "01:04:33",
           "ShortDescriptionLine1": "Edition five 02-12-26",
           "ShortDescriptionLine2": "2026-12-02T16:04:04Z"
-        },
-        {
-          "Title": "מהדורת 15 02-12-26",
-          "StreamerId": "6b1033dc9f19d270630f7fa9",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71618152728.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b1033dc9f19d270630f7fa9",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/7f73dfd1-662f-44e3-9185-3a426a943f5d/hls/master.m3u8"
-          ],
-          "Date": "2026-12-02T15:06:04Z",
-          "Duration": "01:48:31",
-          "ShortDescriptionLine1": "Edition 15 02-12-26",
-          "ShortDescriptionLine2": "2026-12-02T15:06:04Z"
         },
         {
           "Title": "מגזין השבת 28-11-26",
