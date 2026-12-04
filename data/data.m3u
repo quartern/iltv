@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-04 14:10
+# Last updated: 2026-12-04 14:24
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -154,6 +154,9 @@ https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2257912/LIBCODE
 #EXTINF:5745 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/cache/kan1080689/poster" group-title="11 News - Latest shows",שלוש עם קרן רפאלי לנץ | 23.07.26
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2228456/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 
+#EXTINF:5853 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1710843056/uploads/2024/903982457.jpg" group-title="13 News - Latest shows",עושים שישי עם אריק וייס 04.12.26 - התכנית המלאה
+https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_filf5yo0/flavorIds/1_ftolz8s6,1_vy2m9q7f,1_phdujs68,1_tzdb9sls,1_k6vlyoz5,1_og7mtspm/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
+
 #EXTINF:2586 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1714901031/uploads/2024/904042950.jpg" group-title="13 News - Latest shows",המגזין 04.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_0v2rtymt/flavorIds/1_k983j8p5,1_sits3ovd,1_1eq3t16m,1_tlzyz1c7,1_eo0z40hv,1_nfb6jd3e/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
@@ -180,9 +183,6 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_tfbs8l
 
 #EXTINF:6223 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1763642776/uploads/2025/904857870.webp" group-title="13 News - Latest shows",שישי 27.11.26 - המהדורה המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_m1b5o33f/flavorIds/1_lqnmumkl,1_ldms24f7,1_u75vxknw,1_arjjlrk4,1_2l9dqxg7,1_3d03b04q/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
-
-#EXTINF:5834 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1710843056/uploads/2024/903982457.jpg" group-title="13 News - Latest shows",עושים שישי עם אריק וייס 27.11.26 - התכנית המלאה
-https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_pej86zqk/flavorIds/1_k86mtfk0,1_5qgjhmoq,1_92fjpeuz,1_o9e4gozx,1_gbct2tyo,1_2pxov0ts/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/news_co.png" group-title="Sometimes Streams",The news company stream (aka N12)
 https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/n12/hls/live/2041434/n12_p/index.m3u8?b-in-range=800-2400
@@ -436,7 +436,7 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_92xdxr
 #EXTINF:3203 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1789586279/uploads/2026/905360797.jpg" group-title="Reshet 13 Specials",המקור VOD | פרק 8: ויקטורי - המחיר האמיתי
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ur3zopwg/flavorIds/1_1n8tndte,1_olwqo5me,1_r5ikafje,1_ipx2uwvp,1_drzch8nt,1_7d4aj16n/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
-#EXTINF:0 tvg-logo="https://img.mako.co.il/2021/11/07/HD_02_ulpan_shihi_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",אולפן שישי: 04.12.26 [live]
+#EXTINF:0 tvg-logo="https://img.mako.co.il/2026/12/04/Ulpan_Shishi_041226_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",אולפן שישי: 04.12.26 [live]
 https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai
 
 #EXTINF:3945 tvg-logo="https://img.mako.co.il/2026/12/03/Mahadura_Merkazit_031226_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה המרכזית: 03.12.26
@@ -529,6 +529,9 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 #EXTINF:3800 tvg-logo="https://img.mako.co.il/2026/12/02/Bizman_Sheavadetem_021226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: קוד קל לפיצוח
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_021226_VOD_zsa258/Bizman_Sheavadetem_021226_VOD_zsa258_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
+#EXTINF:01:53:45 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71692539046.jpg" group-title="i24 Hebrew - Latest shows",סופשבוע 04-12-26
+https://i24israel-aws.vod.immergo.tv/transcoded/84b555c8-9c12-461e-ad73-2dea1ccc01de/hls/master.m3u8
+
 #EXTINF:01:06:08 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71689515156.jpg" group-title="i24 Hebrew - Latest shows",מהדורת חמש 04-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/a98e81ab-c42a-4f9c-bc3e-d8f97f036498/hls/master.m3u8
 
@@ -555,9 +558,6 @@ https://i24israel.vod.immergo.tv/i24israel/transcoded/fa92c2ea-76a0-4477-b167-75
 
 #EXTINF:01:35:06 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71485785955.jpg" group-title="i24 Hebrew - Latest shows",מגזין השבת 28-11-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/d1b84d5a-0fad-4dd0-a1c8-d4c1ad9ad806/hls/master.m3u8
-
-#EXTINF:01:54:17 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71483507513.jpg" group-title="i24 Hebrew - Latest shows",סופשבוע 28-11-26
-https://i24israel.vod.immergo.tv/i24israel/transcoded/483d41da-2270-4d69-8658-e95166f1c287/hls/master.m3u8
 
 #EXTINF:02:05:31 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71452121228.jpg" group-title="i24 Hebrew - Latest shows",קבינט שישי 27-11-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/300b25f6-ca86-4cc1-87b3-3dce3840829a/hls/master.m3u8
