@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-06 14:13
+# Last updated: 2026-12-06 15:21
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -436,8 +436,8 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_92xdxr
 #EXTINF:3203 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1789586279/uploads/2026/905360797.jpg" group-title="Reshet 13 Specials",המקור VOD | פרק 8: ויקטורי - המחיר האמיתי
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ur3zopwg/flavorIds/1_1n8tndte,1_olwqo5me,1_r5ikafje,1_ipx2uwvp,1_drzch8nt,1_7d4aj16n/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
-#EXTINF:0 tvg-logo="https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה המרכזית: 06.12.26 [live]
-https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai
+#EXTINF:5782 tvg-logo="https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה המרכזית: 06.12.26
+https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22871681/22871681_noAdds/22871681_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:2381 tvg-logo="https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",שבע עם קרן מרציאנו: 06.12.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Seven_With_Keren/22871680/22871680_noAdds/22871680_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
@@ -478,17 +478,11 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 #EXTINF:2101 tvg-logo="https://img.mako.co.il/2026/12/05/Avri_Sherki_051226_VOD2_autoOrient_I_reduced.jpg" group-title="+12 Specials",אברי ושרקי: יועז הנדל
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Avri_Sherki/2026/December/Avri_Sherki_051226_VOD_nhn553/Avri_Sherki_051226_VOD_nhn553_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
-#EXTINF:5174 tvg-logo="https://img.mako.co.il/2026/12/04/Ofira_Ohana_Seri_041226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",אופירה אוחנה סרי: סערת בנט והתפרקות המפלגה
-https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Ofira_Ohana_Sery/2026/December/Ofira_Ohana_Sery_041226_VOD_SNU682/Ofira_Ohana_Sery_041226_VOD_SNU682_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
-
 #EXTINF:2383 tvg-logo="https://img.mako.co.il/2026/12/03/Doh_Matzav_031226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",דוח מצב עם עינב וירון: שעות של הכרעה
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Doh_Matzav/2026/December/Doh_Mazav_041226_VOD_deg328/Doh_Mazav_041226_VOD_deg328_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:1923 tvg-logo="https://img.mako.co.il/2026/11/30/Bizman_Sheavadetem_011226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: ריאיון בלעדי עם וינוד קוסלה
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_011226_VOD_uiu858/Bizman_Sheavadetem_011226_VOD_uiu858_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
-
-#EXTINF:5708 tvg-logo="https://img.mako.co.il/2026/11/27/Ofira_Ohana_Seri_271126_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",אופירה אוחנה סרי: הדרמה במשפט נתניהו
-https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Ofira_Ohana_Sery/2026/November/Ofira_Ohana_Sery_271126_VOD_dgjy29/Ofira_Ohana_Sery_271126_VOD_dgjy29_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:3211 tvg-logo="https://img.mako.co.il/2026/11/27/Habriha_08_261126_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",הבריחה: הסוף שלא דמיינתם
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Habriha/S01/Habriha_08_261126_VOD_ABN592/Habriha_08_261126_VOD_ABN592_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
