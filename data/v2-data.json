@@ -651,13 +651,26 @@
       "Name": "13 News - Latest shows",
       "Items": [
         {
+          "Title": "מוריה בשש 07.12.26 - התכנית המלאה",
+          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1796308080/uploads/2026/905498616.jpg",
+          "StreamerId": "1_p8blg31k",
+          "Date": "2026-12-07 19:36:16",
+          "EpisodeUrl": "https://13tv.co.il/item/vod/news/moriah-berko/episodes/kzao0-905505141/",
+          "Duration": 3157,
+          "ShortDescriptionLine1": "Moriah Berko",
+          "ShortDescriptionLine2": "2026-12-07 19:36:16",
+          "StreamUrls": [
+            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_p8blg31k/flavorIds/1_oechytyr,1_nzd1gjze,1_510qibb1,1_wcpzvfi7,1_0ut3jsfr,1_1wqttysz/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
+          ]
+        },
+        {
           "Title": "שיחת היום 07.12.26 - התכנית המלאה",
           "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1714908062/uploads/2024/904043233.jpg",
           "StreamerId": "1_fklyj1lb",
           "Date": "2026-12-07 18:53:49",
-          "EpisodeUrl": "https://13tv.co.il/item/vod/news/todays-talk/episodes/g5mo7-905505105/",
+          "EpisodeUrl": "https://13tv.co.il/allshows/series/546/season/1/4761977/",
           "Duration": 2676,
-          "ShortDescriptionLine1": "Todays Talk",
+          "ShortDescriptionLine1": "",
           "ShortDescriptionLine2": "2026-12-07 18:53:49",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_fklyj1lb/flavorIds/1_0oytyatp,1_iqzwmgpl,1_x7rfip26,1_o8h9bbgp,1_spfgud8c,1_gcz582m8/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
@@ -713,19 +726,6 @@
           "ShortDescriptionLine2": "2026-12-06 20:51:08",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ayxys6bb/flavorIds/1_dh2js1xf,1_i7wnht51,1_g4ix4yab,1_gh2exip0,1_sac8jwzh,1_lfc9sw9j/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
-          ]
-        },
-        {
-          "Title": "מוריה בשש 06.12.26 - התכנית המלאה",
-          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1796308080/uploads/2026/905498616.jpg",
-          "StreamerId": "1_rzq7inox",
-          "Date": "2026-12-06 19:42:03",
-          "EpisodeUrl": "https://13tv.co.il/allshows/series/675/season/1/4760271/",
-          "Duration": 3175,
-          "ShortDescriptionLine1": "",
-          "ShortDescriptionLine2": "2026-12-06 19:42:03",
-          "StreamUrls": [
-            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_rzq7inox/flavorIds/1_cpbujytv,1_dbvfvmlt,1_8ja1xx7v,1_ile967cj,1_zycptlm9,1_pmj56l99/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
           ]
         },
         {
@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "שבע עם קרן מרציאנו: 07.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg",
+          "Title": "המהדורה המרכזית: 07.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "3c00e82a83f42a10VgnVCM100000830b320aRCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-3c00e82a83f42a1032.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-07T19:52:52+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "The main edition: 07.12.26 [live]"
+        },
+        {
+          "Title": "שבע עם קרן מרציאנו: 07.12.26",
+          "Poster": "https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Seven_With_Keren/22871710/22871710_noAdds/22871710_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "bad1399d83f42a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/economy-2026/c8454a0057c02a10/VOD-bad1399d83f42a1026.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-07T18:57:50+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 07.12.26 [live]"
+          "Live": false,
+          "Duration": 2525,
+          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 07.12.26"
         },
         {
           "Title": "שש עם עודד בן עמי: 07.12.26",
@@ -1921,20 +1935,6 @@
           "Live": false,
           "Duration": 5191,
           "ShortDescriptionLine1": "Today's edition: 07.12.26"
-        },
-        {
-          "Title": "המהדורה המרכזית: 06.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/06/Mahadura_Merkazit_061226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20yonit_vtr2_n20261206_v1/20yonit_vtr2_n20261206_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "04d52b9b20a42a10VgnVCM100000830b320aRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-04d52b9b20a42a1032.htm",
-          "ShortDescriptionLine2": "The decisive moments in the negotiations to form the government",
-          "Date": "2026-12-06T19:51:56+02:00",
-          "Live": false,
-          "Duration": 5849,
-          "ShortDescriptionLine1": "The main edition: 06.12.26"
         },
         {
           "Title": "חדשות סוף השבוע: 05.12.26",
@@ -2052,20 +2052,6 @@
           "Live": false,
           "Duration": 7407,
           "ShortDescriptionLine1": "Morning News with Niv Raskin: Eisenkot's announcement"
-        },
-        {
-          "Title": "אברי ושרקי: הכרזת הממשלה של איזנקוט",
-          "Poster": "https://img.mako.co.il/2026/12/06/Avri_Sherki_061226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Avri_Sherki/2026/December/Avri_Sherki_061226_VOD_ABY582/Avri_Sherki_061226_VOD_ABY582_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "245053713fb32a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "/mako-vod-keshet/avri_and_sherki-2026/VOD-245053713fb32a1026.htm",
-          "ShortDescriptionLine2": "All the updates on the announcement of the Chairman of Ishar Party",
-          "Date": "2026-12-06T23:22:01+02:00",
-          "Live": false,
-          "Duration": 2685,
-          "ShortDescriptionLine1": "Abri and Sharki: the announcement of the government of Izenkot"
         },
         {
           "Title": "אופירה אוחנה סרי: סערת בנט והתפרקות המפלגה",
