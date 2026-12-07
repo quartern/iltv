@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-07 17:55
+# Last updated: 2026-12-07 18:09
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -448,6 +448,9 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_
 #EXTINF:2281 tvg-logo="https://img.mako.co.il/2026/12/07/Hamesh_071226_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",חמש עם רפי רשף: 07.12.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/17hamesh_vtr2_n20261207_v1/17hamesh_vtr2_n20261207_v1_,850,.mp4.csmil/master.m3u8?rv=akamai
 
+#EXTINF:5191 tvg-logo="https://img.mako.co.il/2026/12/07/Mahadurat_Hayom_071226_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",מהדורת היום: 07.12.26
+https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/15hayom_vtr2_n20261207_v1/15hayom_vtr2_n20261207_v1_,850,.mp4.csmil/master.m3u8?rv=akamai
+
 #EXTINF:4439 tvg-logo="https://img.mako.co.il/2026/12/05/Hadshot_Sof_Hashavua_051226_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",חדשות סוף השבוע: 05.12.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20mahadura_fullll_vtr2_v20261205_v1/20mahadura_fullll_vtr2_v20261205_v1_,850,.mp4.csmil/master.m3u8?rv=akamai
 
@@ -526,8 +529,8 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 #EXTINF:3800 tvg-logo="https://img.mako.co.il/2026/12/02/Bizman_Sheavadetem_021226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: קוד קל לפיצוח
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_021226_VOD_zsa258/Bizman_Sheavadetem_021226_VOD_zsa258_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
-#EXTINF:00:49:25 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71801381339.jpg" group-title="i24 Hebrew - Latest shows",7 נוה דרומי 07-12-26
-https://i24israel-aws.vod.immergo.tv/transcoded/9bf8a626-78c5-426f-8000-78e6c854b326/hls/master.m3u8
+#EXTINF:00:49:25 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71801381339.jpg" group-title="i24 Hebrew - Latest shows",7 נוה דרומי 07-12-26
+https://i24israel.vod.immergo.tv/i24israel/transcoded/9bf8a626-78c5-426f-8000-78e6c854b326/hls/master.m3u8
 
 #EXTINF:01:59:02 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71801197149.jpg" group-title="i24 Hebrew - Latest shows",מדברים חדשות 07-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/4b4ef4ce-b612-4147-9424-2a18dc5231a3/hls/master.m3u8
