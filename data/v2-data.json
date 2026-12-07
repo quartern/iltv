@@ -655,9 +655,9 @@
           "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1738416226/uploads/2025/904443488.jpg",
           "StreamerId": "1_sjm22uft",
           "Date": "2026-12-07 22:06:48",
-          "EpisodeUrl": "https://13tv.co.il/item/vod/news/the-main-edition/episodes/md41s-905505462/",
+          "EpisodeUrl": "https://13tv.co.il/allshows/series/278/season/1/4762001/",
           "Duration": 3921,
-          "ShortDescriptionLine1": "The Main Edition",
+          "ShortDescriptionLine1": "",
           "ShortDescriptionLine2": "2026-12-07 22:06:48",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_sjm22uft/flavorIds/1_bbuaryzd,1_f2bixlht,1_jor2z2ep/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
@@ -2025,6 +2025,21 @@
       "Name": "+12 Specials",
       "Items": [
         {
+          "Title": "אברי ושרקי: אברי ושרקי [live]",
+          "Poster": "https://img.mako.co.il/2025/02/16/Avri_and_Sherki_New_X5_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "f5e053713fb32a10VgnVCM200000650a10acRCRD",
+          "EpisodeUrl": "//mako-vod-keshet/avri_and_sherki-2026/VOD-f5e053713fb32a1026.htm",
+          "ShortDescriptionLine2": "Avery Gilad and Yair Sharkey in a special program",
+          "Date": "2026-12-07T23:29:14+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Avri and Sherky: Avri and Sherky [live]"
+        },
+        {
           "Title": "נסלי ויואב: הרכב הממשלה המסתמנת",
           "Poster": "https://img.mako.co.il/2026/12/07/Nesli_Yoav_071226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -2051,20 +2066,6 @@
           "Live": false,
           "Duration": 7407,
           "ShortDescriptionLine1": "Morning News with Niv Raskin: Eisenkot's announcement"
-        },
-        {
-          "Title": "אברי ושרקי: הכרזת הממשלה של איזנקוט",
-          "Poster": "https://img.mako.co.il/2026/12/06/Avri_Sherki_061226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Avri_Sherki/2026/December/Avri_Sherki_061226_VOD_ABY582/Avri_Sherki_061226_VOD_ABY582_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "245053713fb32a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "/mako-vod-keshet/avri_and_sherki-2026/VOD-245053713fb32a1026.htm",
-          "ShortDescriptionLine2": "All the updates on the announcement of the Chairman of Ishar Party",
-          "Date": "2026-12-06T23:22:01+02:00",
-          "Live": false,
-          "Duration": 2685,
-          "ShortDescriptionLine1": "Abri and Sharki: the announcement of the government of Izenkot"
         },
         {
           "Title": "אופירה אוחנה סרי: סערת בנט והתפרקות המפלגה",
