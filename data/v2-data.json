@@ -2025,33 +2025,18 @@
       "Name": "+12 Specials",
       "Items": [
         {
-          "Title": "אברי ושרקי: תאיר איפרגן [live]",
+          "Title": "אברי ושרקי: תאיר איפרגן",
           "Poster": "https://img.mako.co.il/2026/12/07/Avri_Sherki_071226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Avri_Sherki/22871721/22871721_noAdds/22871721_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "f5e053713fb32a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-keshet/avri_and_sherki-2026/VOD-f5e053713fb32a1026.htm",
           "ShortDescriptionLine2": "And also: Rabbi Stav",
           "Date": "2026-12-07T23:29:14+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Avery and Sharky: Tair Ifergan [live]"
-        },
-        {
-          "Title": "נסלי ויואב: הרכב הממשלה המסתמנת",
-          "Poster": "https://img.mako.co.il/2026/12/07/Nesli_Yoav_071226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Nesli_Yoav/2026/December/Nesli_Yoav_071226_VOD_VHU816/Nesli_Yoav_071226_VOD_VHU816_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "645e70a36f032a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "/mako-vod-keshet/nesli_and_yoav-2026/VOD-645e70a36f032a1026.htm",
-          "ShortDescriptionLine2": "When will the government be sworn in? and towards the repeal of the Communications Law",
-          "Date": "2026-12-07T09:36:17+02:00",
           "Live": false,
-          "Duration": 3311,
-          "ShortDescriptionLine1": "Nesli and Yoav: The composition of the emerging government"
+          "Duration": 2337,
+          "ShortDescriptionLine1": "Avery and Sharky: Tair Ifergan"
         },
         {
           "Title": "חדשות הבוקר עם ניב רסקין: ההכרזה של איזנקוט",
@@ -2311,17 +2296,30 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
-          "Title": "מדברים חדשות 07-12-26",
-          "StreamerId": "6b16b644896416f0f85874bf",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71790050227.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b16b644896416f0f85874bf",
+          "Title": "7 נוה דרומי 07-12-26",
+          "StreamerId": "6b17244e2909911cd853704b",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71801381339.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b17244e2909911cd853704b",
           "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/e141cc00-b96f-49a6-888b-8137f74f7cf6/hls/master.m3u8"
+            "https://i24israel-aws.vod.immergo.tv/transcoded/9bf8a626-78c5-426f-8000-78e6c854b326/hls/master.m3u8"
           ],
-          "Date": "2026-12-07T13:36:04Z",
-          "Duration": "01:59:32",
+          "Date": "2026-12-07T21:25:34Z",
+          "Duration": "00:49:25",
+          "ShortDescriptionLine1": "7 Southern Neve 07-12-26",
+          "ShortDescriptionLine2": "2026-12-07T21:25:34Z"
+        },
+        {
+          "Title": "מדברים חדשות 07-12-26",
+          "StreamerId": "6b172305238e0a5a01145bc9",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71801197149.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b172305238e0a5a01145bc9",
+          "StreamUrls": [
+            "https://i24israel-aws.vod.immergo.tv/transcoded/4b4ef4ce-b612-4147-9424-2a18dc5231a3/hls/master.m3u8"
+          ],
+          "Date": "2026-12-07T21:20:05Z",
+          "Duration": "01:59:02",
           "ShortDescriptionLine1": "Talking news 07-12-26",
-          "ShortDescriptionLine2": "2026-12-07T13:36:04Z"
+          "ShortDescriptionLine2": "2026-12-07T21:20:05Z"
         },
         {
           "Title": "הישראלים 06-12-26",
@@ -2348,19 +2346,6 @@
           "Duration": "00:42:42",
           "ShortDescriptionLine1": "The main edition part two 06-12-26",
           "ShortDescriptionLine2": "2026-12-06T20:20:04Z"
-        },
-        {
-          "Title": "7 נדב אלימלך 06-12-26",
-          "StreamerId": "6b15a33a5b91cc68742cd348",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71762230128.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b15a33a5b91cc68742cd348",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/b96faf35-0301-4c24-b544-03c4b2883d67/hls/master.m3u8"
-          ],
-          "Date": "2026-12-06T18:02:34Z",
-          "Duration": "00:48:25",
-          "ShortDescriptionLine1": "7 Nadav Elimelech 06-12-26",
-          "ShortDescriptionLine2": "2026-12-06T18:02:34Z"
         },
         {
           "Title": "מדד גלבוע 06-12-26",
