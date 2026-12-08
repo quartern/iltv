@@ -1866,6 +1866,21 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
+          "Title": "חמש עם רפי רשף: 08.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "d23f455415452a10VgnVCM200000650a10acRCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-d23f455415452a1026.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-08T16:56:00+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Five with Rafi Reshef: 08.12.26 [live]"
+        },
+        {
           "Title": "מהדורת היום: 08.12.26 [live]",
           "Poster": "https://img.mako.co.il/2024/03/27/MahadoraMokdemet_X5_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -1921,20 +1936,6 @@
           "Live": false,
           "Duration": 3001,
           "ShortDescriptionLine1": "Six with Oded Ben Ami: 07.12.26"
-        },
-        {
-          "Title": "חמש עם רפי רשף: 07.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/07/Hamesh_071226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/17hamesh_vtr2_n20261207_v1/17hamesh_vtr2_n20261207_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "b28be82a83f42a10VgnVCM100000830b320aRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-b28be82a83f42a1032.htm",
-          "ShortDescriptionLine2": "Where is he headed? Lieberman's closed yeshiva",
-          "Date": "2026-12-07T16:55:25+02:00",
-          "Live": false,
-          "Duration": 2281,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 07.12.26"
         },
         {
           "Title": "חדשות סוף השבוע: 05.12.26",
@@ -2313,10 +2314,10 @@
         {
           "Title": "מדברים חדשות 08-12-26",
           "StreamerId": "6b18035082c23197e4ae9f50",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71823493241.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71823493241.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b18035082c23197e4ae9f50",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/5d103079-cdda-453f-b1f0-3aa0b51e8563/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/5d103079-cdda-453f-b1f0-3aa0b51e8563/hls/master.m3u8"
           ],
           "Date": "2026-12-08T13:17:04Z",
           "Duration": "01:59:09",
