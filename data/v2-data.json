@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "חמש עם רפי רשף: 09.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "Title": "שש עם עודד בן עמי: 09.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "8c61fec577952a10VgnVCM200000650a10acRCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-8c61fec577952a1026.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-09T17:55:34+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Six with Oded Ben Ami: 09.12.26 [live]"
+        },
+        {
+          "Title": "חמש עם רפי רשף: 09.12.26",
+          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/hamesh_rafi_2026/22871770/22871770_noAdds/22871770_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "c940fec577952a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-c940fec577952a1026.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-09T16:56:11+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 09.12.26 [live]"
+          "Live": false,
+          "Duration": 2381,
+          "ShortDescriptionLine1": "Five with Rafi Reshef: 09.12.26"
         },
         {
           "Title": "מהדורת היום: 09.12.26",
@@ -1921,20 +1935,6 @@
           "Live": false,
           "Duration": 2619,
           "ShortDescriptionLine1": "Seven with the Marciano Foundation: 08.12.26"
-        },
-        {
-          "Title": "שש עם עודד בן עמי: 08.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/08/Shesh_081226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/18shesh_vtr2_n20261208_v1/18shesh_vtr2_n20261208_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "53b1455415452a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-53b1455415452a1026.htm",
-          "ShortDescriptionLine2": "On the way to the inauguration of the Izenkot government",
-          "Date": "2026-12-08T17:55:08+02:00",
-          "Live": false,
-          "Duration": 2908,
-          "ShortDescriptionLine1": "Six with Oded Ben Ami: 08.12.26"
         },
         {
           "Title": "חדשות סוף השבוע: 05.12.26",
@@ -2025,20 +2025,6 @@
     {
       "Name": "+12 Specials",
       "Items": [
-        {
-          "Title": "נסלי ויואב: המילואימניקים נגד חוק הגיוס",
-          "Poster": "https://img.mako.co.il/2026/12/09/Nesli_Yoav_091226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Nesli_Yoav/2026/December/Nesli_Yoav_091226_VOD_cyc646/Nesli_Yoav_091226_VOD_cyc646_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "e1be70a36f032a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "/mako-vod-keshet/nesli_and_yoav-2026/VOD-e1be70a36f032a1026.htm",
-          "ShortDescriptionLine2": "The reservists oppose the new recruitment plan",
-          "Date": "2026-12-09T09:36:01+02:00",
-          "Live": false,
-          "Duration": 3114,
-          "ShortDescriptionLine1": "Nesli and Yoav: The reservists against the conscription law"
-        },
         {
           "Title": "חדשות הבוקר עם ניב רסקין: המו\"מ להרכבת הממשלה",
           "Poster": "https://img.mako.co.il/2026/12/09/Hadshot_Haboker_091226_VOD_autoOrient_I_reduced.jpg",
@@ -2311,6 +2297,19 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "מהדורת 15 09-12-26",
+          "StreamerId": "6b196d4032b976e4fec2f816",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71859909688.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b196d4032b976e4fec2f816",
+          "StreamUrls": [
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/087b3515-bd2a-4031-b3c5-5dec4da38c27/hls/master.m3u8"
+          ],
+          "Date": "2026-12-09T15:01:20Z",
+          "Duration": "01:49:19",
+          "ShortDescriptionLine1": "Edition 15 09-12-26",
+          "ShortDescriptionLine2": "2026-12-09T15:01:20Z"
+        },
+        {
           "Title": "7 נוה דרומי 08-12-26",
           "StreamerId": "6b186e2f6ba9a6c137cfd58a",
           "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71834580358.jpg",
@@ -2374,19 +2373,6 @@
           "Duration": "01:03:22",
           "ShortDescriptionLine1": "Edition five 08-12-26",
           "ShortDescriptionLine2": "2026-12-08T16:11:33Z"
-        },
-        {
-          "Title": "מהדורת 15 08-12-26",
-          "StreamerId": "6b181c4576fe2b9e9f7af064",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71826007095.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b181c4576fe2b9e9f7af064",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/f9cf85a6-a005-4dfe-ba3c-c5fc62dbd8bf/hls/master.m3u8"
-          ],
-          "Date": "2026-12-08T15:03:33Z",
-          "Duration": "01:50:17",
-          "ShortDescriptionLine1": "Edition 15 08-12-26",
-          "ShortDescriptionLine2": "2026-12-08T15:03:33Z"
         },
         {
           "Title": "מדברים חדשות 08-12-26",
