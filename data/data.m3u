@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-10 09:23
+# Last updated: 2026-12-10 09:39
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -154,6 +154,9 @@ https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2257912/LIBCODE
 #EXTINF:5745 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/cache/kan1080689/poster" group-title="11 News - Latest shows",שלוש עם קרן רפאלי לנץ | 23.07.26
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2228456/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 
+#EXTINF:5665 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1714908062/uploads/2024/904043233.jpg" group-title="13 News - Latest shows",שיחת היום 10.12.26 - התכנית המלאה
+https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_8upiv0k3/flavorIds/1_7a88htxl,1_t9nktjt2,1_p9bx8e3s,1_lsnp4zke,1_mheih9dm/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
+
 #EXTINF:1273 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1749117440/uploads/2025/904611810.jpg" group-title="13 News - Latest shows",היום שהיה 09.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_1p2abkvo/flavorIds/1_olr9oava,1_pfrm9866,1_cm8kxm1m,1_iatu3c3m,1_b9j0kxzn,1_1m6ea65c/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
@@ -165,9 +168,6 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_wdvzza
 
 #EXTINF:3168 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1796308080/uploads/2026/905498616.jpg" group-title="13 News - Latest shows",מוריה בשש 09.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_u5eeyx8m/flavorIds/1_7ii8qa26,1_9bdrkaqk,1_r5spq4s2,1_b6aeng7e,1_yz0hgk69,1_c7uk49ut/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
-
-#EXTINF:2700 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1714908062/uploads/2024/904043233.jpg" group-title="13 News - Latest shows",שיחת היום 09.12.26 - התכנית המלאה
-https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_fnj0rpxu/flavorIds/1_rihvnlar,1_bf7k919m,1_tb78ypr4,1_uwoakns9,1_4likrijr,1_lymn1v3e/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
 #EXTINF:5916 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1745140682/uploads/2025/904549087.jpg" group-title="13 News - Latest shows",חדשות היום 09.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_evjq56kg/flavorIds/1_5asmflv5,1_9hsxgbza,1_hfc4bj5g,1_5g3ihq0o,1_chbbljkn,1_rqq6s0xi/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
@@ -480,6 +480,9 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 
 #EXTINF:2585 tvg-logo="https://img.mako.co.il/2026/12/09/Avri_Sherki_091226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",אברי ושרקי: גיא גוטמן
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Avri_Sherki/2026/December/Avri_Sherki_091226_VOD_sds542/Avri_Sherki_091226_VOD_sds542_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
+
+#EXTINF:3309 tvg-logo="https://img.mako.co.il/2026/12/09/Eretz_Nehedereth24_08_091226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",ארץ נהדרת: ערב ההשבעה הגדול
+https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Eretz_Nehederet/S24/EP/Eretz_Nehedereth24_08_091226_VOD_pso154/Eretz_Nehedereth24_08_091226_VOD_pso154_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:5174 tvg-logo="https://img.mako.co.il/2026/12/04/Ofira_Ohana_Seri_041226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",אופירה אוחנה סרי: סערת בנט והתפרקות המפלגה
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Ofira_Ohana_Sery/2026/December/Ofira_Ohana_Sery_041226_VOD_SNU682/Ofira_Ohana_Sery_041226_VOD_SNU682_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
