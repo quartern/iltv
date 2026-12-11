@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-11 11:08
+# Last updated: 2026-12-11 11:25
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -469,6 +469,9 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_
 #EXTINF:2547 tvg-logo="https://img.mako.co.il/2026/12/09/Sheva_091226_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",שבע עם קרן מרציאנו: 09.12.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/19keren1012_vtr2_n20261209_v1/19keren1012_vtr2_n20261209_v1_,850,.mp4.csmil/master.m3u8?rv=akamai
 
+#EXTINF:0 tvg-logo="https://img.mako.co.il/2026/01/29/OfiraOhanaSri_1_x5_re_autoOrient_I_reduced.jpg" group-title="+12 Specials",אופירה אוחנה סרי: השבעת הממשלה החדשה [live]
+https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai
+
 #EXTINF:4686 tvg-logo="https://img.mako.co.il/2026/12/10/Doh_Mazav_101226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",דוח מצב עם עינב וירון: השבעת הממשלה
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Doh_Matzav/2026/December/Doh_Mazav_101226_VOD_jsu154/Doh_Mazav_101226_VOD_jsu154_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
@@ -492,9 +495,6 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 
 #EXTINF:1923 tvg-logo="https://img.mako.co.il/2026/11/30/Bizman_Sheavadetem_011226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: ריאיון בלעדי עם וינוד קוסלה
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_011226_VOD_uiu858/Bizman_Sheavadetem_011226_VOD_uiu858_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
-
-#EXTINF:5708 tvg-logo="https://img.mako.co.il/2026/11/27/Ofira_Ohana_Seri_271126_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",אופירה אוחנה סרי: הדרמה במשפט נתניהו
-https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Ofira_Ohana_Sery/2026/November/Ofira_Ohana_Sery_271126_VOD_dgjy29/Ofira_Ohana_Sery_271126_VOD_dgjy29_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:3211 tvg-logo="https://img.mako.co.il/2026/11/27/Habriha_08_261126_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",הבריחה: הסוף שלא דמיינתם
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Habriha/S01/Habriha_08_261126_VOD_ABN592/Habriha_08_261126_VOD_ABN592_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
