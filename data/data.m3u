@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-12 15:40
+# Last updated: 2026-12-12 15:56
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -445,6 +445,9 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_
 #EXTINF:3211 tvg-logo="https://img.mako.co.il/2026/11/27/Habriha_08_261126_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",הבריחה: הסוף שלא דמיינתם
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Habriha/S01/Habriha_08_261126_VOD_ABN592/Habriha_08_261126_VOD_ABN592_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
+#EXTINF:01:33:25 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_71968475748.jpg" group-title="i24 Hebrew - Latest shows",Show Name מגזין השבת
+https://i24israel-aws.vod.immergo.tv/transcoded/f0377663-7509-4f14-904a-411104ccd1e5/hls/master.m3u8
+
 #EXTINF:01:04:57 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71963179660.jpg" group-title="i24 Hebrew - Latest shows",מהדורת חמש 12-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/23957a4f-e742-4aef-a553-c5454a87027b/hls/master.m3u8
 
@@ -474,9 +477,6 @@ https://i24israel.vod.immergo.tv/i24israel/transcoded/087b3515-bd2a-4031-b3c5-5d
 
 #EXTINF:01:59:10 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71857860960.jpg" group-title="i24 Hebrew - Latest shows",מדברים חדשות 09-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/f5cfc7e2-1fb3-467e-8b4c-2d931d7b1f20/hls/master.m3u8
-
-#EXTINF:01:37:00 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71730269064.jpg" group-title="i24 Hebrew - Latest shows",מגזין השבת 05-12-26
-https://i24israel.vod.immergo.tv/i24israel/transcoded/23905d3a-705b-4764-a467-d1ad148cacaa/hls/master.m3u8
 
 #EXTINF:420 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/cache/kan828914/poster" group-title="Kan Kids",בלואי | פרק 1 - הקסילופון הקסום
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_53bpzfsi/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
