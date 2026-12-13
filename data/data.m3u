@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-13 14:38
+# Last updated: 2026-12-13 15:23
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -154,6 +154,9 @@ https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2257912/LIBCODE
 #EXTINF:5745 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/cache/kan1080689/poster" group-title="11 News - Latest shows",שלוש עם קרן רפאלי לנץ | 23.07.26
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2228456/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 
+#EXTINF:3739 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1738416226/uploads/2025/904443488.jpg" group-title="13 News - Latest shows",המהדורה המרכזית 13.12.26 - המהדורה המלאה
+https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_hikctxb2/flavorIds/1_8xjzkihb,1_6g3wl9m4,1_vh4ivscy,1_i8fth6pg,1_qeq0i8h1,1_5hzzz5zg/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
+
 #EXTINF:2226 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1762690887/uploads/2025/904840631.webp" group-title="13 News - Latest shows",אזור בחירה 13.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_o3zlvrh8/flavorIds/1_ekv4e4fi,1_lymhia7c,1_iko26hqe,1_dltnn41s,1_opa2aoae,1_bbxbwfoz/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
@@ -180,9 +183,6 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_cbldql
 
 #EXTINF:2667 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1749117440/uploads/2025/904611810.jpg" group-title="13 News - Latest shows",היום שהיה 10.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_pzejzb50/flavorIds/1_gk9q6qqz,1_fzeqh1p7,1_pne2xxri,1_fshoq3z4,1_wijg7s6w,1_6ylmkfij/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
-
-#EXTINF:10323 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1738416226/uploads/2025/904443488.jpg" group-title="13 News - Latest shows",המהדורה המרכזית 10.12.26 - המהדורה המלאה
-https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ahxsarab/flavorIds/1_9av2yyd4,1_or9kqcmy,1_8gsq48b1,1_p57vmyep,1_8yvdapix/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/news_co.png" group-title="Sometimes Streams",The news company stream (aka N12)
 https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/n12/hls/live/2041434/n12_p/index.m3u8?b-in-range=800-2400
@@ -519,9 +519,6 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 
 #EXTINF:4475 tvg-logo="https://img.mako.co.il/2025/12/11/Uvda_2025_1_111225_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",עובדה: הצילומים האבודים מהמנהרות
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Uvda/2025/Dec/Uvda26_01_121225_VOD_hvy77/Uvda26_01_121225_VOD_hvy77_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
-
-#EXTINF:3442 tvg-logo="https://img.mako.co.il/2025/12/04/Hasifa6_01_041225_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",חשיפה: שי-לי עטרי שוברת שתיקה
-https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Hassifa/S06/Hasifa6_01_041225_VOD_jhg891/Hasifa6_01_041225_VOD_jhg891_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:3900 tvg-logo="https://img.mako.co.il/2025/10/30/Uvda2024_301025_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",עובדה: זהות סודית בשבי
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Uvda/2024/EP/Uvda2024_19_301025_VOD_DNI482/Uvda2024_19_301025_VOD_DNI482_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
