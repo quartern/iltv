@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "חמש עם רפי רשף: 13.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "Title": "שש עם עודד בן עמי: 13.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "1e78ee52d6e62a10VgnVCM200000650a10acRCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-1e78ee52d6e62a1026.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-13T17:55:33+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Six with Oded Ben Ami: 13.12.26 [live]"
+        },
+        {
+          "Title": "חמש עם רפי רשף: 13.12.26",
+          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/hamesh_rafi_2026/22871892/22871892_noAdds/22871892_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "efc571b6b5e62a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-efc571b6b5e62a1026.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-13T16:55:21+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 13.12.26 [live]"
+          "Live": false,
+          "Duration": 2479,
+          "ShortDescriptionLine1": "Five with Rafi Reshef: 13.12.26"
         },
         {
           "Title": "מהדורת היום: 13.12.26",
@@ -1965,20 +1979,6 @@
           "ShortDescriptionLine1": "The main edition: 10.12.26"
         },
         {
-          "Title": "שש עם עודד בן עמי: 09.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/09/Shesh_091226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/18benamiodeded_vtr2_n20261209_v1/18benamiodeded_vtr2_n20261209_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "8c61fec577952a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-8c61fec577952a1026.htm",
-          "ShortDescriptionLine2": "Eisenkot's explanation to the servants",
-          "Date": "2026-12-09T17:55:34+02:00",
-          "Live": false,
-          "Duration": 2950,
-          "ShortDescriptionLine1": "Six with Oded Ben Ami: 09.12.26"
-        },
-        {
           "Title": "פגוש את העיתונות: 05.12.26",
           "Poster": "https://img.mako.co.il/2026/12/05/Pgus_Et_Haitonut_051226_VOD_re_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -2005,20 +2005,6 @@
           "Live": false,
           "Duration": 901,
           "ShortDescriptionLine1": "The young edition: 18.07.26"
-        },
-        {
-          "Title": "שבע עם קרן מרציאנו: 09.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/09/Sheva_091226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/19keren1012_vtr2_n20261209_v1/19keren1012_vtr2_n20261209_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "3470a9ab68952a10VgnVCM100000830b320aRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/economy-2026/c8454a0057c02a10/VOD-3470a9ab68952a1032.htm",
-          "ShortDescriptionLine2": "22 hours to the swearing in of the Izenkot government",
-          "Date": "",
-          "Live": false,
-          "Duration": 2547,
-          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 09.12.26"
         }
       ]
     },
