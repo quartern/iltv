@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "מהדורת היום: 13.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2024/03/27/MahadoraMokdemet_X5_autoOrient_I_reduced.jpg",
+          "Title": "חמש עם רפי רשף: 13.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "efc571b6b5e62a10VgnVCM200000650a10acRCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-efc571b6b5e62a1026.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-13T16:55:21+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Five with Rafi Reshef: 13.12.26 [live]"
+        },
+        {
+          "Title": "מהדורת היום: 13.12.26",
+          "Poster": "https://img.mako.co.il/2024/03/27/MahadoraMokdemet_X5_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadurat_hayom_2026/22871891/22871891_noAdds/22871891_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "811271b6b5e62a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/early_edition-2026/61c04a0057c02a10/VOD-811271b6b5e62a1026.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-13T14:59:59+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Today's edition: 13.12.26 [live]"
+          "Live": false,
+          "Duration": 5294,
+          "ShortDescriptionLine1": "Today's edition: 13.12.26"
         },
         {
           "Title": "חדשות סוף השבוע: 12.12.26",
@@ -1965,20 +1979,6 @@
           "ShortDescriptionLine1": "Six with Oded Ben Ami: 09.12.26"
         },
         {
-          "Title": "חמש עם רפי רשף: 09.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/09/Hamesh_091226_VOD2_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/17resheflolevi_vtr2_n20261209_v1/17resheflolevi_vtr2_n20261209_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "c940fec577952a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-c940fec577952a1026.htm",
-          "ShortDescriptionLine2": "Tomorrow: the swearing in of the Izenkot government",
-          "Date": "2026-12-09T16:56:11+02:00",
-          "Live": false,
-          "Duration": 2346,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 09.12.26"
-        },
-        {
           "Title": "פגוש את העיתונות: 05.12.26",
           "Poster": "https://img.mako.co.il/2026/12/05/Pgus_Et_Haitonut_051226_VOD_re_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -2029,28 +2029,28 @@
           "Title": "נסלי ויואב: אזהרת הרמטכ\"ל",
           "Poster": "https://img.mako.co.il/2026/12/13/Nesli_Yoav_131226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Hadsot_Haboker/22871884/22871884_noAdds/22871884_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Nesli_Yoav/2026/December/Nesli_Yoav_131226_VOD_ABH592/Nesli_Yoav_131226_VOD_ABH592_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "513f70a36f032a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "//mako-vod-keshet/nesli_and_yoav-2026/VOD-513f70a36f032a1026.htm",
+          "EpisodeUrl": "/mako-vod-keshet/nesli_and_yoav-2026/VOD-513f70a36f032a1026.htm",
           "ShortDescriptionLine2": "The recruitment law and the fight against gender segregation",
           "Date": "2026-12-13T09:37:18+02:00",
           "Live": false,
-          "Duration": 6301,
+          "Duration": 3530,
           "ShortDescriptionLine1": "Nesli and Yoav: The chief of staff's warning"
         },
         {
           "Title": "חדשות הבוקר עם ניב רסקין: הממשלה מתחילה לעבוד",
           "Poster": "https://img.mako.co.il/2026/12/13/Hadshot_Haboker_131226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/hadshot_haboker_2026/22871884/22871884_noAdds/22871884_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Hadshot_Haboker/2026/December/Hadshot_Haboker_131226_VOD_ABUY4821/Hadshot_Haboker_131226_VOD_ABUY4821_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "714de9783f032a10VgnVCM100000700a10acRCRD",
-          "EpisodeUrl": "//mako-vod-keshet/morning_news-2026/VOD-714de9783f032a1027.htm",
+          "EpisodeUrl": "/mako-vod-keshet/morning_news-2026/VOD-714de9783f032a1027.htm",
           "ShortDescriptionLine2": "And also: the masked singer final trio in the studio",
           "Date": "2026-12-13T07:09:17+02:00",
           "Live": false,
-          "Duration": 6301,
+          "Duration": 7935,
           "ShortDescriptionLine1": "Morning News with Niv Raskin: The government is getting to work"
         },
         {
