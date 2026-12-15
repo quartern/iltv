@@ -1881,19 +1881,18 @@
           "ShortDescriptionLine1": "Seven with the Marciano Foundation: 15.12.26 [live]"
         },
         {
-          "Title": "שש עם עודד בן עמי: 15.12.26 [live]",
+          "Title": "שש עם עודד בן עמי: 15.12.26",
           "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/six_with/22871953/22871953_noAdds/22871953_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "f84d821b66872a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-f84d821b66872a1033.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-15T17:55:15+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Six with Oded Ben Ami: 15.12.26 [live]"
+          "Live": false,
+          "Duration": 3025,
+          "ShortDescriptionLine1": "Six with Oded Ben Ami: 15.12.26"
         },
         {
           "Title": "חמש עם רפי רשף: 15.12.26",
@@ -2312,6 +2311,19 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "מהדורת חמש 15-12-26",
+          "StreamerId": "6b216bbf4e87107b3a5cab4c",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72064976700.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b216bbf4e87107b3a5cab4c",
+          "StreamUrls": [
+            "https://i24israel-aws.vod.immergo.tv/transcoded/74d6ef07-d451-40fa-a2ff-586d0c21306d/hls/master.m3u8"
+          ],
+          "Date": "2026-12-15T16:33:03Z",
+          "Duration": "01:05:09",
+          "ShortDescriptionLine1": "Fifth Edition 12-26-15",
+          "ShortDescriptionLine2": "2026-12-15T16:33:03Z"
+        },
+        {
           "Title": "הישראלים 14-12-26",
           "StreamerId": "6b20648d223c347a255853cb",
           "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72039257049.jpg",
@@ -2362,19 +2374,6 @@
           "Duration": "01:00:31",
           "ShortDescriptionLine1": "Gilboa Index 12-14-26",
           "ShortDescriptionLine2": "2026-12-14T17:05:34Z"
-        },
-        {
-          "Title": "מהדורת חמש 14-12-26",
-          "StreamerId": "6b201d69f9033076f21f08b0",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72031970351.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b201d69f9033076f21f08b0",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/b5aa226e-9bba-44d5-84e4-13ad38e3bd4b/hls/master.m3u8"
-          ],
-          "Date": "2026-12-14T16:46:33Z",
-          "Duration": "00:52:37",
-          "ShortDescriptionLine1": "Edition Five 12-14-26",
-          "ShortDescriptionLine2": "2026-12-14T16:46:33Z"
         },
         {
           "Title": " הערביסטים 12-12-26",
