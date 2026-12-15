@@ -651,6 +651,19 @@
       "Name": "13 News - Latest shows",
       "Items": [
         {
+          "Title": "מוריה בשש 15.12.26 - התכנית המלאה",
+          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1796308080/uploads/2026/905498616.jpg",
+          "StreamerId": "1_221akpsp",
+          "Date": "2026-12-15 19:32:51",
+          "EpisodeUrl": "https://13tv.co.il/allshows/series/675/season/1/4771069/",
+          "Duration": 3061,
+          "ShortDescriptionLine1": "",
+          "ShortDescriptionLine2": "2026-12-15 19:32:51",
+          "StreamUrls": [
+            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_221akpsp/flavorIds/1_vt1ey218,1_gr1618hk,1_mql506a2,1_ol3qn3gd,1_as6os5v2,1_6gy2p7dj/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
+          ]
+        },
+        {
           "Title": "שיחת היום 15.12.26 - התכנית המלאה",
           "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1714908062/uploads/2024/904043233.jpg",
           "StreamerId": "1_0a2lfsq1",
@@ -713,19 +726,6 @@
           "ShortDescriptionLine2": "2026-12-14 20:37:37",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_zpmmcwix/flavorIds/1_1z0w24i9,1_avomfe3v,1_nfxah7ah,1_uygfhkmm,1_swz1tc55,1_ikhwit34/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
-          ]
-        },
-        {
-          "Title": "מוריה בשש 14.12.26 - התכנית המלאה",
-          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1796308080/uploads/2026/905498616.jpg",
-          "StreamerId": "1_nhg8mxbv",
-          "Date": "2026-12-14 19:41:43",
-          "EpisodeUrl": "https://13tv.co.il/allshows/series/675/season/1/4768979/",
-          "Duration": 3119,
-          "ShortDescriptionLine1": "",
-          "ShortDescriptionLine2": "2026-12-14 19:41:43",
-          "StreamUrls": [
-            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_nhg8mxbv/flavorIds/1_u901uf7s,1_dxyzwdu7,1_fjp664ja,1_3y51mrw8,1_nlefl6y6,1_vxlhqhe1/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
           ]
         },
         {
@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "שבע עם קרן מרציאנו: 15.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg",
+          "Title": "המהדורה המרכזית: 15.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "0ad6821b66872a10VgnVCM1000006375d3e7RCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-0ad6821b66872a1033.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-15T19:52:25+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "The main edition: 15.12.26 [live]"
+        },
+        {
+          "Title": "שבע עם קרן מרציאנו: 15.12.26",
+          "Poster": "https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Seven_With_Keren/22871940/22871940_noAdds/22871940_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "e222821b66872a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/economy-2026/c8454a0057c02a10/VOD-e222821b66872a1033.htm",
           "ShortDescriptionLine2": "The State Hayomkira Events Committee is underway",
           "Date": "2026-12-15T18:58:07+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 15.12.26 [live]"
+          "Live": false,
+          "Duration": 2455,
+          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 15.12.26"
         },
         {
           "Title": "שש עם עודד בן עמי: 15.12.26",
@@ -1921,20 +1935,6 @@
           "Live": false,
           "Duration": 5102,
           "ShortDescriptionLine1": "Today's edition: 15.12.26"
-        },
-        {
-          "Title": "המהדורה המרכזית: 14.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/14/Mahadura_Merkazit_141226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20mahadura_fullll_vtr2_n20261214_v1/20mahadura_fullll_vtr2_n20261214_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "bda05406e2472a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-bda05406e2472a1033.htm",
-          "ShortDescriptionLine2": "Recordings of the former head of the Shin Bet on the alert before 7.10",
-          "Date": "2026-12-14T19:52:25+02:00",
-          "Live": false,
-          "Duration": 4690,
-          "ShortDescriptionLine1": "The main edition: 14.12.26"
         },
         {
           "Title": "חדשות סוף השבוע: 12.12.26",
@@ -2313,10 +2313,10 @@
         {
           "Title": "מדד גלבוע 15-12-26",
           "StreamerId": "6b21755c0673fc36844412f0",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72065950112.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72065950112.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b21755c0673fc36844412f0",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/35e03f24-8aa0-45ff-af8d-23f845f883ec/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/35e03f24-8aa0-45ff-af8d-23f845f883ec/hls/master.m3u8"
           ],
           "Date": "2026-12-15T17:14:04Z",
           "Duration": "01:01:17",
