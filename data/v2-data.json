@@ -1999,7 +1999,7 @@
           ],
           "StreamerId": "8c0a079ebea32a10VgnVCM100000830b320aRCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/meet_the_press-2026/db35c76808c02a10/VOD-8c0a079ebea32a1032.htm",
-          "ShortDescriptionLine2": "A day before Eisenkot's mandate expires",
+          "ShortDescriptionLine2": "A day before the expiration of Eisenkot's mandate",
           "Date": "2026-12-05T18:00:08+02:00",
           "Live": false,
           "Duration": 5318,
@@ -2024,6 +2024,21 @@
     {
       "Name": "+12 Specials",
       "Items": [
+        {
+          "Title": "אברי ושרקי: אברי ושרקי [live]",
+          "Poster": "https://img.mako.co.il/2025/02/16/Avri_and_Sherki_New_X5_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "237a318e09472a10VgnVCM1000006375d3e7RCRD",
+          "EpisodeUrl": "//mako-vod-keshet/avri_and_sherki-2026/VOD-237a318e09472a1033.htm",
+          "ShortDescriptionLine2": "Avery Gilad and Yair Sharkey in a special program",
+          "Date": "2026-12-15T23:48:39+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Avri and Sherky: Avri and Sherky [live]"
+        },
         {
           "Title": "נסלי ויואב: ועדת החקירה",
           "Poster": "https://img.mako.co.il/2026/12/15/Nesli_Yoav_151226_VOD_autoOrient_I_reduced.jpg",
@@ -2051,20 +2066,6 @@
           "Live": false,
           "Duration": 7758,
           "ShortDescriptionLine1": "The morning news with Niv Raskin: The test of the coalition"
-        },
-        {
-          "Title": "אברי ושרקי: יונתן שמריז ",
-          "Poster": "https://img.mako.co.il/2026/12/15/Avri_Sherki_141226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Avri_Sherki/2026/December/Avri_Sherki_141226_VOD_pos836/Avri_Sherki_141226_VOD_pos836_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "a533888d3ba42a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "/mako-vod-keshet/avri_and_sherki-2026/VOD-a533888d3ba42a1026.htm",
-          "ShortDescriptionLine2": "Also: Ethan Ginzburg, Josh Breiner, Ruthie Rodner",
-          "Date": "2026-12-14T23:39:41+02:00",
-          "Live": false,
-          "Duration": 2542,
-          "ShortDescriptionLine1": "Avery and Sherky: Yonatan Shamriz"
         },
         {
           "Title": "אופירה אוחנה סרי: השבעת הממשלה החדשה",
@@ -2312,10 +2313,10 @@
         {
           "Title": "הישראלים 15-12-26",
           "StreamerId": "6b21a7c08e0722e2c1d2710c",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72071259765.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72071259765.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b21a7c08e0722e2c1d2710c",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/6fa1bb3a-3dc4-4959-8f02-8f26351033dd/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/6fa1bb3a-3dc4-4959-8f02-8f26351033dd/hls/master.m3u8"
           ],
           "Date": "2026-12-15T20:49:04Z",
           "Duration": "01:17:31",
