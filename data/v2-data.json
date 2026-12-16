@@ -2025,19 +2025,18 @@
       "Name": "+12 Specials",
       "Items": [
         {
-          "Title": "ארץ נהדרת: התנגשות בחפיפה [live]",
+          "Title": "ארץ נהדרת: התנגשות בחפיפה",
           "Poster": "https://img.mako.co.il/2026/10/08/Eeretz2026_01_x5_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Eretz_Nehederet_24/A191923/A191923_noAdds/A191923_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "0085358a8aa42a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-keshet/eretz_nehederet-s24/VOD-0085358a8aa42a1026.htm",
           "ShortDescriptionLine2": "The change of government in a wonderful land version",
           "Date": "2026-12-16T21:40:30+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Eretz Nehederet: Collision in overlap [live]"
+          "Live": false,
+          "Duration": 3297,
+          "ShortDescriptionLine1": "Eretz Nehederet: Collision in overlap"
         },
         {
           "Title": "נסלי ויואב: משבר המשילות בנגב",
@@ -2313,10 +2312,10 @@
         {
           "Title": "המהדורה המרכזית 16-12-26",
           "StreamerId": "6b22ea416dd0e13fced782f8",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72104152250.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72104152250.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b22ea416dd0e13fced782f8",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/2e533721-d733-4f0a-9474-b1d45b845704/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/2e533721-d733-4f0a-9474-b1d45b845704/hls/master.m3u8"
           ],
           "Date": "2026-12-16T19:45:05Z",
           "Duration": "01:33:35",
