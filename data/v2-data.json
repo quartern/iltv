@@ -1866,19 +1866,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "חדשות סוף השבוע: 19.12.26 [live]",
+          "Title": "חדשות סוף השבוע: 19.12.26",
           "Poster": "https://img.mako.co.il/2026/12/19/Hadshot_Sof_Hashavua_191226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Weekend_News/22872067/22872067_noAdds/22872067_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "3422ee1ea9282a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/weekend-news-2026/3716c76808c02a10/VOD-3422ee1ea9282a1033.htm",
           "ShortDescriptionLine2": "The siege of the house where the Speaker of the Knesset is staying",
           "Date": "2026-12-19T19:52:41+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Weekend news: 19.12.26 [live]"
+          "Live": false,
+          "Duration": 3823,
+          "ShortDescriptionLine1": "Weekend news: 19.12.26"
         },
         {
           "Title": "פגוש את העיתונות: 19.12.26",
@@ -2257,10 +2256,10 @@
         {
           "Title": "סופשבוע 19-12-26",
           "StreamerId": "6b26c76d1347c9b2cccd795f",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72206173821.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72206173821.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b26c76d1347c9b2cccd795f",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/c51c34f9-0dcf-425d-9bb5-32554c1857d8/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/c51c34f9-0dcf-425d-9bb5-32554c1857d8/hls/master.m3u8"
           ],
           "Date": "2026-12-19T18:05:33Z",
           "Duration": "01:53:57",
