@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "פגוש את העיתונות: 19.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2022/09/08/PgoshEtHaEitonot_i_re_reduced.jpg",
+          "Title": "חדשות סוף השבוע: 19.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/Sofash_02_X5_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "3422ee1ea9282a10VgnVCM1000006375d3e7RCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/weekend-news-2026/3716c76808c02a10/VOD-3422ee1ea9282a1033.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-19T19:52:41+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Weekend news: 19.12.26 [live]"
+        },
+        {
+          "Title": "פגוש את העיתונות: 19.12.26",
+          "Poster": "https://img.mako.co.il/2022/09/08/PgoshEtHaEitonot_i_re_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Pgosh_Et_Haitonut/22872066/22872066_noAdds/22872066_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "c083ee1ea9282a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/meet_the_press-2026/db35c76808c02a10/VOD-c083ee1ea9282a1033.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-19T17:59:28+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Meet the press: 19.12.26 [live]"
+          "Live": false,
+          "Duration": 5086,
+          "ShortDescriptionLine1": "Meet the press: 19.12.26"
         },
         {
           "Title": "שבת בחמש: 19.12.26",
@@ -1977,20 +1991,6 @@
           "Live": false,
           "Duration": 5189,
           "ShortDescriptionLine1": "Today's edition: 17.12.26"
-        },
-        {
-          "Title": "חדשות סוף השבוע: 12.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/12/Mahadura_Merkazit_121226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20mahadura_fulll_vtr2_n20261212_v1/20mahadura_fulll_vtr2_n20261212_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "5374ca6fac362a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/weekend-news-2026/3716c76808c02a10/VOD-5374ca6fac362a1026.htm",
-          "ShortDescriptionLine2": "Updates from the two rallies in Tel Aviv",
-          "Date": "2026-12-12T19:53:55+02:00",
-          "Live": false,
-          "Duration": 3534,
-          "ShortDescriptionLine1": "Weekend news: 12.12.26"
         },
         {
           "Title": "פגוש את העיתונות: 12.12.26",
