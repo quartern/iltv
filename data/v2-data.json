@@ -1866,19 +1866,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "המהדורה המרכזית: 21.12.26 [live]",
+          "Title": "המהדורה המרכזית: 21.12.26",
           "Poster": "https://img.mako.co.il/2026/12/21/Mahadura_Merkazit_211226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22872118/22872118_noAdds/22872118_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "de2f7ec3cc892a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-de2f7ec3cc892a1034.htm",
           "ShortDescriptionLine2": "New details from the attack storm that was not in Iran",
           "Date": "2026-12-21T19:52:13+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "The main edition: 21.12.26 [live]"
+          "Live": false,
+          "Duration": 4046,
+          "ShortDescriptionLine1": "The main edition: 21.12.26"
         },
         {
           "Title": "שבע עם קרן מרציאנו: 21.12.26",
@@ -2005,20 +2004,6 @@
           "Live": false,
           "Duration": 5421,
           "ShortDescriptionLine1": "Meet the press: 12.12.26"
-        },
-        {
-          "Title": "המהדורה הצעירה: 18.07.26",
-          "Poster": "https://img.mako.co.il/2026/07/18/Hamahdura_Zeira_180727_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/07/tzeiraa_vtr2_n20260714_v1/tzeiraa_vtr2_n20260714_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "b3ad608a4996f910VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/young_edition-2026/e786c6736c8fe910/VOD-b3ad608a4996f91026.htm",
-          "ShortDescriptionLine2": "Learn artificial intelligence",
-          "Date": "2026-07-18T07:12:55+03:00",
-          "Live": false,
-          "Duration": 901,
-          "ShortDescriptionLine1": "The young edition: 18.07.26"
         }
       ]
     },
@@ -2255,17 +2240,17 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
-          "Title": "סגירת מעגל מרגשת: משה לוין פוגש את מי שהצילו את חייו",
-          "StreamerId": "6b297cf1a4e11043e53732d6",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72278713960.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b297cf1a4e11043e53732d6",
+          "Title": "המקרה שמדאיג את המומחים: סוכני OpenAI הקימו עולם וירטואלי",
+          "StreamerId": "6b297ef0cdfb012a719c8084",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72278924183.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b297ef0cdfb012a719c8084",
           "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/bfc3d30b-d383-40c0-9f21-4cf20383da62/hls/master.m3u8"
+            "https://i24israel-aws.vod.immergo.tv/transcoded/885bcffb-c99b-407c-ad11-880260996319/hls/master.m3u8"
           ],
-          "Date": "2026-12-21T19:24:33Z",
-          "Duration": "00:07:17",
-          "ShortDescriptionLine1": "An exciting closing of the circle: Moshe Levin meets the person who saved his life",
-          "ShortDescriptionLine2": "2026-12-21T19:24:33Z"
+          "Date": "2026-12-21T19:33:04Z",
+          "Duration": "00:03:57",
+          "ShortDescriptionLine1": "The case that worries the experts: OpenAI agents have created a virtual world",
+          "ShortDescriptionLine2": "2026-12-21T19:33:04Z"
         },
         {
           "Title": "שבע עם נוה דרומי 21-12-26",
