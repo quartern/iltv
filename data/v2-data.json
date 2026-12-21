@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "שבע עם קרן מרציאנו: 21.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg",
+          "Title": "המהדורה המרכזית: 21.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "de2f7ec3cc892a10VgnVCM2000008c47fa13RCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-de2f7ec3cc892a1034.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-21T19:52:13+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "The main edition: 21.12.26 [live]"
+        },
+        {
+          "Title": "שבע עם קרן מרציאנו: 21.12.26",
+          "Poster": "https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Seven_With_Keren/22872117/22872117_noAdds/22872117_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "91287ec3cc892a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/economy-2026/c8454a0057c02a10/VOD-91287ec3cc892a1034.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-21T18:57:00+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 21.12.26 [live]"
+          "Live": false,
+          "Duration": 2419,
+          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 21.12.26"
         },
         {
           "Title": "שש עם עודד בן עמי: 21.12.26",
@@ -1921,20 +1935,6 @@
           "Live": false,
           "Duration": 5102,
           "ShortDescriptionLine1": "Today's edition: 21.12.26"
-        },
-        {
-          "Title": "המהדורה המרכזית: 20.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/20/Mahadura_Merkazit_201226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20mahadurafullfix_vtr2_n20261220_v1/20mahadurafullfix_vtr2_n20261220_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "766596844a292a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-766596844a292a1033.htm",
-          "ShortDescriptionLine2": "New documents from the attack on the police officers in Ayalon",
-          "Date": "2026-12-20T19:52:16+02:00",
-          "Live": false,
-          "Duration": 3876,
-          "ShortDescriptionLine1": "The main edition: 20.12.26"
         },
         {
           "Title": "חדשות סוף השבוע: 19.12.26",
