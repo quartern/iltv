@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-22 15:51
+# Last updated: 2026-12-22 16:06
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -394,6 +394,9 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ydeex1
 #EXTINF:3011 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1759000807/uploads/2025/904780843.jpg" group-title="Reshet 13 Docu",היום שאחרי האח הגדול - 24 שעות עם כוכבי העונה
 https://raw.githubusercontent.com/quartern/iltv/develop/cache/1_e4ua5oi8/a.m3u8
 
+#EXTINF:3844 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1797964032/uploads/2026/905535183.jpg" group-title="Reshet 13 Specials",ווארט VOD | פרק 13: השידוך המפתיע
+https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_9uws56zs/flavorIds/1_ec0rsdp0,1_xaptjuh0,1_lx2zwc11,1_j6z7p6py,1_5a8o5grf,1_cyp0wjka/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
+
 #EXTINF:1774 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1797888680/uploads/2026/905533068.jpg" group-title="Reshet 13 Specials",הצינור 21.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_vapzohwd/flavorIds/1_xc95zi68,1_po1sdslt,1_gpv02yw7,1_51d009rh,1_m1n8gg05,1_78pbc81f/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
@@ -408,9 +411,6 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_2rw8be
 
 #EXTINF:3528 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1797190313/uploads/2026/905516127.jpg" group-title="Reshet 13 Specials",ווארט VOD | פרק 10: המציאות מתפרצת לדייט
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_3ew62pc7/flavorIds/1_duzvlk38,1_4h042ts6,1_iepso2vd,1_jqkzop1n,1_minq9b1t,1_anvv200b/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
-
-#EXTINF:3606 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1796758225/uploads/2026/905507541.jpg" group-title="Reshet 13 Specials",ווארט VOD | פרק 9: יהודה ומיכל - ההחלטה
-https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_8kcl84pp/flavorIds/1_l895bhnc,1_hv225c0k,1_xkftwdfn,1_ea8g8b29,1_1aig18mp,1_ost2yfjc/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
 #EXTINF:3828 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1796327823/uploads/2026/905499216.jpg" group-title="Reshet 13 Specials",המקור VOD | פרק 12: ההימור של עבאס וסגלוביץ
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_gaqby66h/flavorIds/1_aw9tht23,1_2dx45odr,1_92o552up,1_mfdwhdi1,1_wj3dneda,1_6hc7jvzt/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
@@ -517,8 +517,8 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 #EXTINF:3800 tvg-logo="https://img.mako.co.il/2026/12/02/Bizman_Sheavadetem_021226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: קוד קל לפיצוח
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_021226_VOD_zsa258/Bizman_Sheavadetem_021226_VOD_zsa258_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
-#EXTINF:00:04:14 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72315639444.jpg" group-title="i24 Hebrew - Latest shows",התקיפה שנמנעה, דקה אחר דקה: קרב הגרסאות בין נתניהו לאייזנקוט
-https://i24israel-aws.vod.immergo.tv/transcoded/dc19a12c-b3dd-4238-964a-2eb7ab67d743/hls/master.m3u8
+#EXTINF:00:04:14 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72315639444.jpg" group-title="i24 Hebrew - Latest shows",התקיפה שנמנעה, דקה אחר דקה: קרב הגרסאות בין נתניהו לאייזנקוט
+https://i24israel.vod.immergo.tv/i24israel/transcoded/dc19a12c-b3dd-4238-964a-2eb7ab67d743/hls/master.m3u8
 
 #EXTINF:00:49:37 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72311765839.jpg" group-title="i24 Hebrew - Latest shows",7 עם נוה דרומי 22-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/88a5c3f6-e139-44d7-8fc5-26de10eae6d7/hls/master.m3u8
