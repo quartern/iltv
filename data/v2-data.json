@@ -2025,6 +2025,21 @@
       "Name": "+12 Specials",
       "Items": [
         {
+          "Title": "אברי ושרקי: אברי ושרקי [live]",
+          "Poster": "https://img.mako.co.il/2025/02/16/Avri_and_Sherki_New_X5_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "8ac6060300392a10VgnVCM1000006375d3e7RCRD",
+          "EpisodeUrl": "//mako-vod-keshet/avri_and_sherki-2026/VOD-8ac6060300392a1033.htm",
+          "ShortDescriptionLine2": "Avery Gilad and Yair Sharkey in a special program",
+          "Date": "2026-12-22T23:29:00+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Avri and Sherky: Avri and Sherky [live]"
+        },
+        {
           "Title": "נסלי ויואב: פגישת טראמפ ואיזנקוט",
           "Poster": "https://img.mako.co.il/2026/12/22/Nesli_Yoav_221226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -2051,20 +2066,6 @@
           "Live": false,
           "Duration": 7282,
           "ShortDescriptionLine1": "This morning's news with Niv Raskin: Towards the meeting between Trump and Eisenkot"
-        },
-        {
-          "Title": "אברי ושרקי: יוסף חדאד",
-          "Poster": "https://img.mako.co.il/2026/12/22/Avri_Sherki_211226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Avri_Sherki/2026/December/Avri_Sherki_211226_VOD_gfd547/Avri_Sherki_211226_VOD_gfd547_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "2265060300392a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "/mako-vod-keshet/avri_and_sherki-2026/VOD-2265060300392a1033.htm",
-          "ShortDescriptionLine2": "And also: Yaron Avraham, Barak Ravid, Sara Haatsani",
-          "Date": "2026-12-21T23:39:32+02:00",
-          "Live": false,
-          "Duration": 2421,
-          "ShortDescriptionLine1": "Avri and Sharki: Yosef Haddad"
         },
         {
           "Title": "אופירה אוחנה סרי: שאול מרידור בריאיון",
@@ -2254,17 +2255,30 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
-          "Title": "התקיפה שנמנעה, דקה אחר דקה: קרב הגרסאות בין נתניהו לאייזנקוט",
-          "StreamerId": "6b2addcfcbc2a0cb4fb7bc08",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72315639444.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b2addcfcbc2a0cb4fb7bc08",
+          "Title": "הישראלים 22-12-26",
+          "StreamerId": "6b2ae2b7facee37defe5d7f1",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72316094164.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b2ae2b7facee37defe5d7f1",
           "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/dc19a12c-b3dd-4238-964a-2eb7ab67d743/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/42efe2f2-f525-4eff-81eb-4bf1824ca428/hls/master.m3u8"
           ],
-          "Date": "2026-12-22T20:30:07Z",
-          "Duration": "00:04:14",
-          "ShortDescriptionLine1": "The attack that was prevented, minute by minute: the battle of versions between Netanyahu and Eisenkot",
-          "ShortDescriptionLine2": "2026-12-22T20:30:07Z"
+          "Date": "2026-12-22T20:51:03Z",
+          "Duration": "00:50:05",
+          "ShortDescriptionLine1": "The Israelis 12-22-26",
+          "ShortDescriptionLine2": "2026-12-22T20:51:03Z"
+        },
+        {
+          "Title": "המהדורה המרכזית 22-12-26",
+          "StreamerId": "6b2ae16e3085c2889801fdf2",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72315936278.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b2ae16e3085c2889801fdf2",
+          "StreamUrls": [
+            "https://i24israel-aws.vod.immergo.tv/transcoded/99dd9e8f-1c1d-4f23-9f1f-a31000339b91/hls/master.m3u8"
+          ],
+          "Date": "2026-12-22T20:45:34Z",
+          "Duration": "01:30:17",
+          "ShortDescriptionLine1": "The main edition 22-12-26",
+          "ShortDescriptionLine2": "2026-12-22T20:45:34Z"
         },
         {
           "Title": "7 עם נוה דרומי 22-12-26",
@@ -2330,19 +2344,6 @@
           "Duration": "01:59:23",
           "ShortDescriptionLine1": "Talking news 21-12-26",
           "ShortDescriptionLine2": "2026-12-21T21:24:34Z"
-        },
-        {
-          "Title": "הישראלים 21-12-26",
-          "StreamerId": "6b2990832234ccf6655de414",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72280672546.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b2990832234ccf6655de414",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/8072e746-7cc7-434a-ac67-f974deb37c69/hls/master.m3u8"
-          ],
-          "Date": "2026-12-21T20:48:03Z",
-          "Duration": "01:19:59",
-          "ShortDescriptionLine1": "The Israelis 12-21-26",
-          "ShortDescriptionLine2": "2026-12-21T20:48:03Z"
         },
         {
           "Title": "הערביסטים 19-12-26",
