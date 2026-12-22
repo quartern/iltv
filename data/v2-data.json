@@ -1866,19 +1866,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "המהדורה המרכזית: 22.12.26 [live]",
+          "Title": "המהדורה המרכזית: 22.12.26",
           "Poster": "https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22872148/22872148_noAdds/22872148_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "df56bb6a63c92a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-df56bb6a63c92a1034.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-22T19:53:04+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "The main edition: 22.12.26 [live]"
+          "Live": false,
+          "Duration": 3971,
+          "ShortDescriptionLine1": "The main edition: 22.12.26"
         },
         {
           "Title": "שבע עם קרן מרציאנו: 22.12.26",
@@ -2255,6 +2254,19 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "סערה בכנסת: ח\"כים ערבים יעמדו בראש ועדות הבריאות והכלכלה",
+          "StreamerId": "6b2acead9d8b4b2ebdcb10fe",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72314074322.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b2acead9d8b4b2ebdcb10fe",
+          "StreamUrls": [
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/f2bed6e0-3ca1-464c-a5ed-5af9e708d802/hls/master.m3u8"
+          ],
+          "Date": "2026-12-22T19:25:33Z",
+          "Duration": "00:03:03",
+          "ShortDescriptionLine1": "Uproar in the Knesset: Arab MKs will head the health and economy committees",
+          "ShortDescriptionLine2": "2026-12-22T19:25:33Z"
+        },
+        {
           "Title": "7 עם נוה דרומי 22-12-26",
           "StreamerId": "6b2abafe9d8b4b2ebdcaeba5",
           "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72311765839.jpg",
@@ -2331,19 +2343,6 @@
           "Duration": "01:19:59",
           "ShortDescriptionLine1": "The Israelis 12-21-26",
           "ShortDescriptionLine2": "2026-12-21T20:48:03Z"
-        },
-        {
-          "Title": "המהדורה המרכזית 21-12-26",
-          "StreamerId": "6b298059a4e11043e5373a0c",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72279003983.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b298059a4e11043e5373a0c",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/d9fa43c3-773d-42e2-b2fe-2396fa4fa910/hls/master.m3u8"
-          ],
-          "Date": "2026-12-21T19:39:05Z",
-          "Duration": "01:31:50",
-          "ShortDescriptionLine1": "The main edition 12-21-26",
-          "ShortDescriptionLine2": "2026-12-21T19:39:05Z"
         },
         {
           "Title": "הערביסטים 19-12-26",

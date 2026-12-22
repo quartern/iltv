@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-22 14:21
+# Last updated: 2026-12-22 14:38
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -436,8 +436,8 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_92xdxr
 #EXTINF:3203 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1789586279/uploads/2026/905360797.jpg" group-title="Reshet 13 Specials",המקור VOD | פרק 8: ויקטורי - המחיר האמיתי
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ur3zopwg/flavorIds/1_1n8tndte,1_olwqo5me,1_r5ikafje,1_ipx2uwvp,1_drzch8nt,1_7d4aj16n/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
-#EXTINF:0 tvg-logo="https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה המרכזית: 22.12.26 [live]
-https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai
+#EXTINF:3971 tvg-logo="https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה המרכזית: 22.12.26
+https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22872148/22872148_noAdds/22872148_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:2455 tvg-logo="https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",שבע עם קרן מרציאנו: 22.12.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Seven_With_Keren/22872147/22872147_noAdds/22872147_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
@@ -517,6 +517,9 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 #EXTINF:3800 tvg-logo="https://img.mako.co.il/2026/12/02/Bizman_Sheavadetem_021226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: קוד קל לפיצוח
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_021226_VOD_zsa258/Bizman_Sheavadetem_021226_VOD_zsa258_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
+#EXTINF:00:03:03 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72314074322.jpg" group-title="i24 Hebrew - Latest shows",סערה בכנסת: ח"כים ערבים יעמדו בראש ועדות הבריאות והכלכלה
+https://i24israel.vod.immergo.tv/i24israel/transcoded/f2bed6e0-3ca1-464c-a5ed-5af9e708d802/hls/master.m3u8
+
 #EXTINF:00:49:37 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72311765839.jpg" group-title="i24 Hebrew - Latest shows",7 עם נוה דרומי 22-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/88a5c3f6-e139-44d7-8fc5-26de10eae6d7/hls/master.m3u8
 
@@ -534,9 +537,6 @@ https://i24israel.vod.immergo.tv/i24israel/transcoded/1d1d7914-fe57-4b93-97e0-c5
 
 #EXTINF:01:19:59 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72280672546.jpg" group-title="i24 Hebrew - Latest shows",הישראלים 21-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/8072e746-7cc7-434a-ac67-f974deb37c69/hls/master.m3u8
-
-#EXTINF:01:31:50 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72279003983.jpg" group-title="i24 Hebrew - Latest shows",המהדורה המרכזית 21-12-26
-https://i24israel.vod.immergo.tv/i24israel/transcoded/d9fa43c3-773d-42e2-b2fe-2396fa4fa910/hls/master.m3u8
 
 #EXTINF:00:49:44 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72228051606.jpg" group-title="i24 Hebrew - Latest shows",הערביסטים 19-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/4b122ff8-5291-4270-92f6-78d2e915ad6f/hls/master.m3u8
