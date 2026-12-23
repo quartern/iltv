@@ -1866,19 +1866,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "שש עם עודד בן עמי: 23.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
+          "Title": "שבע עם קרן מרציאנו: 23.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "ef0481a5ca1a2a10VgnVCM1000006375d3e7RCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/economy-2026/c8454a0057c02a10/VOD-ef0481a5ca1a2a1033.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-23T18:56:48+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 23.12.26 [live]"
+        },
+        {
+          "Title": "שש עם עודד בן עמי: 23.12.26",
+          "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/six_with/22872190/22872190_noAdds/22872190_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "1ae181a5ca1a2a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-1ae181a5ca1a2a1033.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-23T17:55:35+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Six with Oded Ben Ami: 23.12.26 [live]"
+          "Live": false,
+          "Duration": 2897,
+          "ShortDescriptionLine1": "Six with Oded Ben Ami: 23.12.26"
         },
         {
           "Title": "חמש עם רפי רשף: 23.12.26",
@@ -1923,20 +1937,6 @@
           "ShortDescriptionLine1": "The main edition: 22.12.26"
         },
         {
-          "Title": "שבע עם קרן מרציאנו: 22.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/22/Sheva_221226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/19sheva_vtr2_n20261222_v1/19sheva_vtr2_n20261222_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "5485bb6a63c92a10VgnVCM2000008c47fa13RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/economy-2026/c8454a0057c02a10/VOD-5485bb6a63c92a1034.htm",
-          "ShortDescriptionLine2": "The updates and preparations for the Trump-Eisenkot meeting",
-          "Date": "2026-12-22T18:57:53+02:00",
-          "Live": false,
-          "Duration": 2353,
-          "ShortDescriptionLine1": "Seven with the Marciano Foundation: 22.12.26"
-        },
-        {
           "Title": "חדשות סוף השבוע: 19.12.26",
           "Poster": "https://img.mako.co.il/2026/12/19/Hadshot_Sof_Hashavua_191226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -1977,20 +1977,6 @@
           "Live": false,
           "Duration": 2589,
           "ShortDescriptionLine1": "Saturday at five: 19.12.26"
-        },
-        {
-          "Title": "אולפן שישי: 18.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/18/Ulpan_Shishi_18126_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20ulpash_vtr_v20261218_v1/20ulpash_vtr_v20261218_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "f4edee1ea9282a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/ulpan-shishi-2026/053bc76808c02a10/VOD-f4edee1ea9282a1033.htm",
-          "ShortDescriptionLine2": "The leading candidate to be the next police commissioner",
-          "Date": "2026-12-18T19:54:33+02:00",
-          "Live": false,
-          "Duration": 5840,
-          "ShortDescriptionLine1": "Studio Friday: 18.12.26"
         },
         {
           "Title": "פגוש את העיתונות: 12.12.26",
@@ -2257,10 +2243,10 @@
         {
           "Title": "מהדורת חמש 23-12-26",
           "StreamerId": "6b2bf25c07ec7fa7f33a9e96",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72344286501.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72344286501.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b2bf25c07ec7fa7f33a9e96",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/9c571e84-5141-4962-8ebe-49ddea006de0/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/9c571e84-5141-4962-8ebe-49ddea006de0/hls/master.m3u8"
           ],
           "Date": "2026-12-23T16:10:04Z",
           "Duration": "01:03:15",
