@@ -2025,19 +2025,18 @@
       "Name": "+12 Specials",
       "Items": [
         {
-          "Title": "ארץ נהדרת: מה באמת קרה במאר-א-לאגו? [live]",
+          "Title": "ארץ נהדרת: מה באמת קרה במאר-א-לאגו?",
           "Poster": "https://img.mako.co.il/2026/10/08/Eeretz2026_01_x5_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Eretz_Nehederet_24/A191924/A191924_noAdds/A191924_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "c9b5358a8aa42a10VgnVCM200000650a10acRCRD",
           "EpisodeUrl": "//mako-vod-keshet/eretz_nehederet-s24/VOD-c9b5358a8aa42a1026.htm",
           "ShortDescriptionLine2": "Eisenkot's summit landing at Trump's",
           "Date": "2026-12-23T21:43:06+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Eretz Nehederet: What Really Happened at Mar-a-Lago? [live]"
+          "Live": false,
+          "Duration": 3113,
+          "ShortDescriptionLine1": "Eretz Nehederet: What Really Happened at Mar-a-Lago?"
         },
         {
           "Title": "נסלי ויואב: טראמפ נפגש עם איזנקוט",
@@ -2052,20 +2051,6 @@
           "Live": false,
           "Duration": 3536,
           "ShortDescriptionLine1": "Nesli and Yoav: Trump met with Eisenkot"
-        },
-        {
-          "Title": "חדשות הבוקר עם ניב רסקין: פסגת איזנקוט-טראמפ",
-          "Poster": "https://img.mako.co.il/2026/12/23/Hadshot_Haboker_231226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Hadshot_Haboker/2026/December/Hadshot_Haboker_231226_VOD_DIB853/Hadshot_Haboker_231226_VOD_DIB853_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "77c31f56ce292a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "/mako-vod-keshet/morning_news-2026/VOD-77c31f56ce292a1033.htm",
-          "ShortDescriptionLine2": "Eisencott-Trump summit in Florida - all the details",
-          "Date": "2026-12-23T07:10:21+02:00",
-          "Live": false,
-          "Duration": 7390,
-          "ShortDescriptionLine1": "Morning News with Niv Raskin: Eisencott-Trump summit"
         },
         {
           "Title": "אברי ושרקי: פסגת איזנקוט-טראמפ",
@@ -2257,10 +2242,10 @@
         {
           "Title": "המהדורה המרכזית 23-12-26",
           "StreamerId": "6b2c2375026a4ac7ff459e19",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72349847286.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72349847286.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b2c2375026a4ac7ff459e19",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/b92b16eb-41bc-4859-9ac9-3db5547577de/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/b92b16eb-41bc-4859-9ac9-3db5547577de/hls/master.m3u8"
           ],
           "Date": "2026-12-23T19:39:33Z",
           "Duration": "01:33:23",
