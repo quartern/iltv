@@ -651,6 +651,19 @@
       "Name": "13 News - Latest shows",
       "Items": [
         {
+          "Title": "אזור בחירה 23.12.26 - התכנית המלאה",
+          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1762690887/uploads/2025/904840631.webp",
+          "StreamerId": "1_1o3yhycl",
+          "Date": "2026-12-23 21:27:47",
+          "EpisodeUrl": "https://13tv.co.il/allshows/series/340/season/1/4779017/",
+          "Duration": 2285,
+          "ShortDescriptionLine1": "",
+          "ShortDescriptionLine2": "2026-12-23 21:27:47",
+          "StreamUrls": [
+            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_1o3yhycl/flavorIds/1_ase8rq0l,1_kf0seusj,1_ojfv0vvl,1_8wjkhb0d,1_m9xgpxyw,1_skjydtbb/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
+          ]
+        },
+        {
           "Title": "מוריה בשש 23.12.26 - התכנית המלאה",
           "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1796308080/uploads/2026/905498616.jpg",
           "StreamerId": "1_p0ykya6j",
@@ -713,19 +726,6 @@
           "ShortDescriptionLine2": "2026-12-22 22:04:53",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_7wban0as/flavorIds/1_xkzzv18e,1_rzgq9lc5,1_ytx01egj,1_l7pc863b,1_kr6srqvh,1_mnzjzznm/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
-          ]
-        },
-        {
-          "Title": "אזור בחירה 22.12.26 - התכנית המלאה",
-          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1762690887/uploads/2025/904840631.webp",
-          "StreamerId": "1_dk6iobye",
-          "Date": "2026-12-22 20:38:24",
-          "EpisodeUrl": "https://13tv.co.il/allshows/series/340/season/1/4777862/",
-          "Duration": 2323,
-          "ShortDescriptionLine1": "",
-          "ShortDescriptionLine2": "2026-12-22 20:38:24",
-          "StreamUrls": [
-            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_dk6iobye/flavorIds/1_51x5uy2m,1_u5jeoflf,1_4qaa5h34,1_k2erbt6t,1_tox36l3g,1_q2mpps8y/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
           ]
         },
         {
@@ -1866,19 +1866,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "המהדורה המרכזית: 23.12.26 [live]",
+          "Title": "המהדורה המרכזית: 23.12.26",
           "Poster": "https://img.mako.co.il/2026/12/23/Madura_Merkazit_231226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22872178/22872178_noAdds/22872178_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "ed8581a5ca1a2a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-ed8581a5ca1a2a1033.htm",
           "ShortDescriptionLine2": "The violence is rampant: Minister Yair Golan in an exclusive interview",
           "Date": "2026-12-23T19:52:14+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "The main edition: 23.12.26 [live]"
+          "Live": false,
+          "Duration": 4982,
+          "ShortDescriptionLine1": "The main edition: 23.12.26"
         },
         {
           "Title": "שבע עם קרן מרציאנו: 23.12.26",
@@ -2026,6 +2025,21 @@
       "Name": "+12 Specials",
       "Items": [
         {
+          "Title": "ארץ נהדרת: מה באמת קרה במאר-א-לאגו? [live]",
+          "Poster": "https://img.mako.co.il/2026/10/08/Eeretz2026_01_x5_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "c9b5358a8aa42a10VgnVCM200000650a10acRCRD",
+          "EpisodeUrl": "//mako-vod-keshet/eretz_nehederet-s24/VOD-c9b5358a8aa42a1026.htm",
+          "ShortDescriptionLine2": "Eisenkot's summit landing at Trump's",
+          "Date": "2026-12-23T21:43:06+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Eretz Nehederet: What Really Happened at Mar-a-Lago? [live]"
+        },
+        {
           "Title": "נסלי ויואב: טראמפ נפגש עם איזנקוט",
           "Poster": "https://img.mako.co.il/2026/12/23/Nesli_Yoav_231226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -2122,20 +2136,6 @@
           "Live": false,
           "Duration": 3619,
           "ShortDescriptionLine1": "While You Worked: Childhood in Fast Motion"
-        },
-        {
-          "Title": "ארץ נהדרת: התנגשות בחפיפה",
-          "Poster": "https://img.mako.co.il/2026/12/16/Eretz_Nehederet24_09_121226_Hafifa_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Eretz_Nehederet/S24/EP/Eretz_Nehederet24_09_121226_VOD_vfg475/Eretz_Nehederet24_09_121226_VOD_vfg475_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "0085358a8aa42a10VgnVCM200000650a10acRCRD",
-          "EpisodeUrl": "/mako-vod-keshet/eretz_nehederet-s24/VOD-0085358a8aa42a1026.htm",
-          "ShortDescriptionLine2": "The change of government in a wonderful land version",
-          "Date": "2026-12-16T21:40:30+02:00",
-          "Live": false,
-          "Duration": 3267,
-          "ShortDescriptionLine1": "Eretz Nehederet: Collision in overlap"
         },
         {
           "Title": "אופירה אוחנה סרי: השבעת הממשלה החדשה",
