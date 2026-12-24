@@ -649,6 +649,19 @@
       "Name": "13 News - Latest shows",
       "Items": [
         {
+          "Title": "היום שהיה 24.12.26 - התכנית המלאה",
+          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1749117440/uploads/2025/904611810.jpg",
+          "StreamerId": "1_2gl33f8c",
+          "Date": "2026-12-24 23:52:46",
+          "EpisodeUrl": "https://13tv.co.il/allshows/series/294/season/1/4779540/",
+          "Duration": 1552,
+          "ShortDescriptionLine1": "",
+          "ShortDescriptionLine2": "2026-12-24 23:52:46",
+          "StreamUrls": [
+            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_2gl33f8c/flavorIds/1_nkfynmzo,1_orx6vssk,1_nli2m8cq,1_py75po4z,1_gvtkky9f,1_fy9knhtj/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
+          ]
+        },
+        {
           "Title": "המהדורה המרכזית 24.12.26 - המהדורה המלאה",
           "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1738416226/uploads/2025/904443488.jpg",
           "StreamerId": "1_2los097j",
@@ -711,19 +724,6 @@
           "ShortDescriptionLine2": "2026-12-24 18:35:14",
           "StreamUrls": [
             "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_weupkb4a/flavorIds/1_q60di537,1_p9r3tx5c,1_grf2p5tq,1_p3xe71si,1_jnx79pch,1_doov52g5/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
-          ]
-        },
-        {
-          "Title": "היום שהיה 23.12.26 - התכנית המלאה",
-          "Poster": "https://media3.reshet.tv/image/upload/t_grid-item-large/v1749117440/uploads/2025/904611810.jpg",
-          "StreamerId": "1_5issdya6",
-          "Date": "2026-12-23 23:57:16",
-          "EpisodeUrl": "https://13tv.co.il/allshows/series/294/season/1/4779025/",
-          "Duration": 1393,
-          "ShortDescriptionLine1": "",
-          "ShortDescriptionLine2": "2026-12-23 23:57:16",
-          "StreamUrls": [
-            "https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_5issdya6/flavorIds/1_jt6upstb,1_0petd4jy,1_o1zqfx2d,1_adfie1va,1_l87daq6s,1_ftsot8rz/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8"
           ]
         },
         {
@@ -2023,19 +2023,18 @@
       "Name": "+12 Specials",
       "Items": [
         {
-          "Title": "דוח מצב עם עינב וירון: דוח מצב [live]",
+          "Title": "דוח מצב עם עינב וירון: דוח מצב",
           "Poster": "https://img.mako.co.il/2025/08/27/DohMazav2025_X5_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/doh_matzav_2026/22872223/22872223_noAdds/22872223_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "f5d85b781f632a10VgnVCM100000830b320aRCRD",
           "EpisodeUrl": "//mako-vod-keshet/status_report-2026/VOD-f5d85b781f632a1032.htm",
           "ShortDescriptionLine2": "Einav Galili and Yaron Avraham summarize the week",
           "Date": "2026-12-24T23:13:09+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Status report with Einav and Yaron: Status report [live]"
+          "Live": false,
+          "Duration": 2139,
+          "ShortDescriptionLine1": "Status report with Einav and Yaron: Status report"
         },
         {
           "Title": "עובדה: דדי ברנע ראש המוסד שראה הכל",
