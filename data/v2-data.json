@@ -1864,19 +1864,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "חמש עם רפי רשף: 24.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "Title": "שש עם עודד בן עמי: 24.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "592f0415bc6a2a10VgnVCM1000006375d3e7RCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-592f0415bc6a2a1033.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-24T17:55:39+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Six with Oded Ben Ami: 12/24/26 [live]"
+        },
+        {
+          "Title": "חמש עם רפי רשף: 24.12.26",
+          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/hamesh_rafi_2026/22872219/22872219_noAdds/22872219_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "824d0415bc6a2a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-824d0415bc6a2a1033.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-24T16:55:47+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 24.12.26 [live]"
+          "Live": false,
+          "Duration": 2491,
+          "ShortDescriptionLine1": "Five with Rafi Reshef: 24.12.26"
         },
         {
           "Title": "מהדורת היום: 24.12.26",
@@ -1919,34 +1933,6 @@
           "Live": false,
           "Duration": 2368,
           "ShortDescriptionLine1": "Seven with the Marciano Foundation: 23.12.26"
-        },
-        {
-          "Title": "שש עם עודד בן עמי: 23.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/23/Shesh_231226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/18shesh_vtr2_n20261223_v1/18shesh_vtr2_n20261223_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "1ae181a5ca1a2a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-1ae181a5ca1a2a1033.htm",
-          "ShortDescriptionLine2": "Eisenkot-Trump meeting: all the developments",
-          "Date": "2026-12-23T17:55:35+02:00",
-          "Live": false,
-          "Duration": 2859,
-          "ShortDescriptionLine1": "Six with Oded Ben Ami: 23.12.26"
-        },
-        {
-          "Title": "חדשות סוף השבוע: 19.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/19/Hadshot_Sof_Hashavua_191226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20mahadura_full_vtr2_n20261219_v1/20mahadura_full_vtr2_n20261219_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "3422ee1ea9282a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/weekend-news-2026/3716c76808c02a10/VOD-3422ee1ea9282a1033.htm",
-          "ShortDescriptionLine2": "The siege of the house where the Speaker of the Knesset is staying",
-          "Date": "2026-12-19T19:52:41+02:00",
-          "Live": false,
-          "Duration": 3808,
-          "ShortDescriptionLine1": "Weekend news: 19.12.26"
         },
         {
           "Title": "פגוש את העיתונות: 19.12.26",
@@ -2253,6 +2239,19 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "מהדורת חמש 24-12-26",
+          "StreamerId": "6b2d32651d4d5b4e22b4b91e",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72377994441.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b2d32651d4d5b4e22b4b91e",
+          "StreamUrls": [
+            "https://i24israel-aws.vod.immergo.tv/transcoded/3df34572-8ae3-49ef-b5ed-b92a8a57053d/hls/master.m3u8"
+          ],
+          "Date": "2026-12-24T14:55:33Z",
+          "Duration": "01:50:41",
+          "ShortDescriptionLine1": "Fifth edition 12-24-26",
+          "ShortDescriptionLine2": "2026-12-24T14:55:33Z"
+        },
+        {
           "Title": "מדברים חדשות 24-12-26",
           "StreamerId": "6b2d1dc645b2860e55a54fc6",
           "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72375876557.jpg",
@@ -2303,19 +2302,6 @@
           "Duration": "00:49:57",
           "ShortDescriptionLine1": "7 Nadav Elimelech 12-23-26",
           "ShortDescriptionLine2": "2026-12-23T17:58:33Z"
-        },
-        {
-          "Title": "מהדורת חמש 23-12-26",
-          "StreamerId": "6b2bf25c07ec7fa7f33a9e96",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72344286501.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b2bf25c07ec7fa7f33a9e96",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/9c571e84-5141-4962-8ebe-49ddea006de0/hls/master.m3u8"
-          ],
-          "Date": "2026-12-23T16:10:04Z",
-          "Duration": "01:03:15",
-          "ShortDescriptionLine1": "Fifth edition 12-23-26",
-          "ShortDescriptionLine2": "2026-12-23T16:10:04Z"
         },
         {
           "Title": "מהדורת 15 23-12-26",
