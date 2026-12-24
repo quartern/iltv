@@ -1864,19 +1864,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "המהדורה המרכזית: 24.12.26 [live]",
+          "Title": "המהדורה המרכזית: 24.12.26",
           "Poster": "https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22872208/22872208_noAdds/22872208_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "38900415bc6a2a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-38900415bc6a2a1033.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-24T19:53:03+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "The main edition: 24.12.26 [live]"
+          "Live": false,
+          "Duration": 4522,
+          "ShortDescriptionLine1": "The main edition: 24.12.26"
         },
         {
           "Title": "שבע עם קרן מרציאנו: 24.12.26",
@@ -2023,6 +2022,21 @@
     {
       "Name": "+12 Specials",
       "Items": [
+        {
+          "Title": "עובדה: דדי ברנע ראש המוסד שראה הכל [live]",
+          "Poster": "https://img.mako.co.il/2026/11/30/Ovda_2026_x5_re_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "e5ec70c99cd72a10VgnVCM1000006375d3e7RCRD",
+          "EpisodeUrl": "//mako-vod-keshet/uvda-2027/VOD-e5ec70c99cd72a1033.htm",
+          "ShortDescriptionLine2": "Dedi Barnea speaks for the first time and opens everything",
+          "Date": "2026-12-24T21:37:37+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Uvda: Dedi Barnea, head of the Mossad who saw everything [live]"
+        },
         {
           "Title": "נסלי ויואב: לקראת הפגנות נוספות",
           "Poster": "https://img.mako.co.il/2026/12/24/Nesli_Yoav_241226_VOD_autoOrient_I_reduced.jpg",
