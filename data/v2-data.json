@@ -2023,19 +2023,33 @@
       "Name": "+12 Specials",
       "Items": [
         {
-          "Title": "עובדה: דדי ברנע ראש המוסד שראה הכל [live]",
-          "Poster": "https://img.mako.co.il/2026/11/30/Ovda_2026_x5_re_autoOrient_I_reduced.jpg",
+          "Title": "דוח מצב עם עינב וירון: דוח מצב [live]",
+          "Poster": "https://img.mako.co.il/2025/08/27/DohMazav2025_X5_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "f5d85b781f632a10VgnVCM100000830b320aRCRD",
+          "EpisodeUrl": "//mako-vod-keshet/status_report-2026/VOD-f5d85b781f632a1032.htm",
+          "ShortDescriptionLine2": "Einav Galili and Yaron Avraham summarize the week",
+          "Date": "2026-12-24T23:13:09+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Status report with Einav and Yaron: Status report [live]"
+        },
+        {
+          "Title": "עובדה: דדי ברנע ראש המוסד שראה הכל",
+          "Poster": "https://img.mako.co.il/2026/12/24/Uvda_241226_VOD_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/uvda_2027/22872221/22872221_noAdds/22872221_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "e5ec70c99cd72a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-keshet/uvda-2027/VOD-e5ec70c99cd72a1033.htm",
           "ShortDescriptionLine2": "Dedi Barnea speaks for the first time and opens everything",
           "Date": "2026-12-24T21:37:37+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Uvda: Dedi Barnea, head of the Mossad who saw everything [live]"
+          "Live": false,
+          "Duration": 3803,
+          "ShortDescriptionLine1": "Uvda: Dedi Barnea, head of the Mossad who saw everything"
         },
         {
           "Title": "נסלי ויואב: לקראת הפגנות נוספות",
@@ -2120,20 +2134,6 @@
           "Live": false,
           "Duration": 5350,
           "ShortDescriptionLine1": "Ofira Ohana Seri: Shaul Meridor in an interview"
-        },
-        {
-          "Title": "דוח מצב עם עינב וירון: לילה של הפגנות ברחבי הארץ",
-          "Poster": "https://img.mako.co.il/2026/12/17/Doh_Matzav_171226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Doh_Matzav/2026/December/Doh_Mazav_171226_VOD_ytu478/Doh_Mazav_171226_VOD_ytu478_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "cc985b781f632a10VgnVCM100000830b320aRCRD",
-          "EpisodeUrl": "/mako-vod-keshet/status_report-2026/VOD-cc985b781f632a1032.htm",
-          "ShortDescriptionLine2": "Also: Mansour Abbas in an interview about the rampant violence",
-          "Date": "2026-12-17T23:12:09+02:00",
-          "Live": false,
-          "Duration": 2289,
-          "ShortDescriptionLine1": "Situation report with Einav and Yaron: a night of demonstrations throughout the country"
         },
         {
           "Title": "עובדה: איזנקוט, כל הדרך לבלפור",
@@ -2267,12 +2267,25 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "הערביסטים 24-12-26",
+          "StreamerId": "6b2d81bb42a657913692099b",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72386649450.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b2d81bb42a657913692099b",
+          "StreamUrls": [
+            "https://i24israel-aws.vod.immergo.tv/transcoded/d4dd760f-7b01-46ee-a100-21e43e943e91/hls/master.m3u8"
+          ],
+          "Date": "2026-12-24T20:34:03Z",
+          "Duration": "00:53:25",
+          "ShortDescriptionLine1": "The Arabists 24-12-26",
+          "ShortDescriptionLine2": "2026-12-24T20:34:03Z"
+        },
+        {
           "Title": "המהדורה המרכזית 24-12-26",
           "StreamerId": "6b2d740542a657913691ef61",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72385241315.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72385241315.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b2d740542a657913691ef61",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/d899d2d0-e8c9-4cc4-afeb-92312d58ea52/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/d899d2d0-e8c9-4cc4-afeb-92312d58ea52/hls/master.m3u8"
           ],
           "Date": "2026-12-24T19:35:33Z",
           "Duration": "01:37:49",
@@ -2356,19 +2369,6 @@
           "Duration": "01:15:08",
           "ShortDescriptionLine1": "The Israelis 12-23-26",
           "ShortDescriptionLine2": "2026-12-23T20:50:05Z"
-        },
-        {
-          "Title": "הערביסטים 19-12-26",
-          "StreamerId": "6b279a5d375cdc2ce07af3c5",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72228051606.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b279a5d375cdc2ce07af3c5",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/4b122ff8-5291-4270-92f6-78d2e915ad6f/hls/master.m3u8"
-          ],
-          "Date": "2026-12-20T09:05:33Z",
-          "Duration": "00:49:44",
-          "ShortDescriptionLine1": "The Arabists 12-26-19",
-          "ShortDescriptionLine2": "2026-12-20T09:05:33Z"
         },
         {
           "Title": "מגזין השבת 19-12-26",
