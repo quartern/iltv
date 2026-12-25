@@ -1864,19 +1864,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "המהדורה המרכזית: 24.12.26 [live]",
+          "Title": "המהדורה המרכזית: 24.12.26",
           "Poster": "https://img.mako.co.il/2026/12/24/Mahadura_Merkazit_241226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/mahadura_fullfixx_vtr2_n20261224_v1/mahadura_fullfixx_vtr2_n20261224_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "38900415bc6a2a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-38900415bc6a2a1033.htm",
           "ShortDescriptionLine2": "Reports from the demonstration centers and from the cabinet meeting",
           "Date": "2026-12-24T19:53:03+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "The main edition: 24.12.26 [live]"
+          "Live": false,
+          "Duration": 4498,
+          "ShortDescriptionLine1": "The main edition: 24.12.26"
         },
         {
           "Title": "שבע עם קרן מרציאנו: 24.12.26",
@@ -1933,20 +1932,6 @@
           "Live": false,
           "Duration": 5019,
           "ShortDescriptionLine1": "Today's edition: 24.12.26"
-        },
-        {
-          "Title": "חדשות סוף השבוע: 19.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/19/Hadshot_Sof_Hashavua_191226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20mahadura_full_vtr2_n20261219_v1/20mahadura_full_vtr2_n20261219_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "3422ee1ea9282a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/weekend-news-2026/3716c76808c02a10/VOD-3422ee1ea9282a1033.htm",
-          "ShortDescriptionLine2": "The siege of the house where the Speaker of the Knesset is staying",
-          "Date": "2026-12-19T19:52:41+02:00",
-          "Live": false,
-          "Duration": 3808,
-          "ShortDescriptionLine1": "Weekend news: 19.12.26"
         },
         {
           "Title": "פגוש את העיתונות: 19.12.26",
