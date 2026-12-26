@@ -1864,19 +1864,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "חדשות סוף השבוע: 26.12.26 [live]",
+          "Title": "חדשות סוף השבוע: 26.12.26",
           "Poster": "https://img.mako.co.il/2021/11/07/Sofash_02_X5_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Weekend_News/22872272/22872272_noAdds/22872272_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "a73b6876cd6a2a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/weekend-news-2026/3716c76808c02a10/VOD-a73b6876cd6a2a1033.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-26T19:53:20+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Weekend news: 26.12.26 [live]"
+          "Live": false,
+          "Duration": 4718,
+          "ShortDescriptionLine1": "Weekend news: 26.12.26"
         },
         {
           "Title": "פגוש את העיתונות: 26.12.26",
@@ -1961,20 +1960,6 @@
           "Live": false,
           "Duration": 2950,
           "ShortDescriptionLine1": "Six with Oded Ben Ami: 12/24/26"
-        },
-        {
-          "Title": "חמש עם רפי רשף: 24.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/24/Hamesh_241226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/17hamesh_vtr2_n20261224_v1/17hamesh_vtr2_n20261224_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "824d0415bc6a2a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-824d0415bc6a2a1033.htm",
-          "ShortDescriptionLine2": "Record preparations for protests: more than 2000 police officers",
-          "Date": "2026-12-24T16:55:47+02:00",
-          "Live": false,
-          "Duration": 2488,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 24.12.26"
         },
         {
           "Title": "מהדורת היום: 24.12.26",
@@ -2267,6 +2252,19 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "יצא לפגוש חברים ונרצח ביפו: אמו של איליאן גאורגייב דורשת תשובות",
+          "StreamerId": "6b3016acf7e0f6e913d23359",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72455265219.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b3016acf7e0f6e913d23359",
+          "StreamUrls": [
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/63525dca-adfd-4844-b916-34fe4bb4b67e/hls/master.m3u8"
+          ],
+          "Date": "2026-12-26T19:34:04Z",
+          "Duration": "00:04:21",
+          "ShortDescriptionLine1": "Went out to meet friends and was murdered in Jaffa: Ilian Georgiev's mother demands answers",
+          "ShortDescriptionLine2": "2026-12-26T19:34:04Z"
+        },
+        {
           "Title": "מהדורת חמש 26-12-26",
           "StreamerId": "6b2fe7adf7e0f6e913d1bdc2",
           "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72450183141.jpg",
@@ -2395,19 +2393,6 @@
           "Duration": "01:15:08",
           "ShortDescriptionLine1": "The Israelis 12-23-26",
           "ShortDescriptionLine2": "2026-12-23T20:50:05Z"
-        },
-        {
-          "Title": "מגזין השבת 19-12-26",
-          "StreamerId": "6b26e117134a8fc11af1b48c",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72209041529.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b26e117134a8fc11af1b48c",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/36e0d0ff-5dfd-44f2-90fb-10c755bd10f0/hls/master.m3u8"
-          ],
-          "Date": "2026-12-19T19:55:03Z",
-          "Duration": "01:39:08",
-          "ShortDescriptionLine1": "Shabbat magazine 12-26-19",
-          "ShortDescriptionLine2": "2026-12-19T19:55:03Z"
         }
       ]
     },
