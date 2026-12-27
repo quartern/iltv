@@ -1867,14 +1867,14 @@
           "Title": "המהדורה המרכזית: 27.12.26",
           "Poster": "https://img.mako.co.il/2026/12/27/Mahadura_Merkazit_271226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22872293/22872293_noAdds/22872293_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/20mahadura_fulll_vtr2_n20261227_v1/20mahadura_fulll_vtr2_n20261227_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "3ae5ed13926b2a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-3ae5ed13926b2a1034.htm",
           "ShortDescriptionLine2": "The dramatic exposure of Amit Segal and Barak Ravid",
           "Date": "2026-12-27T19:50:56+02:00",
           "Live": false,
-          "Duration": 3847,
+          "Duration": 3888,
           "ShortDescriptionLine1": "The main edition: 27.12.26"
         },
         {
@@ -2023,6 +2023,21 @@
       "Name": "+12 Specials",
       "Items": [
         {
+          "Title": "אברי ושרקי: שלמה מעוז [live]",
+          "Poster": "https://img.mako.co.il/2025/02/16/Avri_and_Sherki_New_X5_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "e907060300392a10VgnVCM1000006375d3e7RCRD",
+          "EpisodeUrl": "//mako-vod-keshet/avri_and_sherki-2026/VOD-e907060300392a1033.htm",
+          "ShortDescriptionLine2": "Also: Amit Segal, Efrat Shimoni Sesser and Moran Klaper",
+          "Date": "2026-12-27T23:29:53+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Avri and Sharky: Shlomo Maoz [live]"
+        },
+        {
           "Title": "נסלי ויואב: הפגנות האופוזיציה",
           "Poster": "https://img.mako.co.il/2026/12/27/Nesli_Yoav_271226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
@@ -2049,20 +2064,6 @@
           "Live": false,
           "Duration": 7912,
           "ShortDescriptionLine1": "This morning's news with Niv Raskin: Hezbollah's Chief of Staff has been eliminated"
-        },
-        {
-          "Title": "אברי ושרקי: ח\"כ רפי בן שטרית",
-          "Poster": "https://img.mako.co.il/2026/12/27/Avri_Sherki_261226_VOD1_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Avri_Sherki/2026/December/Avri_Sherki_261226_VOD_lkm28/Avri_Sherki_261226_VOD_lkm28_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "d5a7060300392a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "/mako-vod-keshet/avri_and_sherki-2026/VOD-d5a7060300392a1033.htm",
-          "ShortDescriptionLine2": "And also: Nir Debori, Brahano Tagnia",
-          "Date": "2026-12-26T23:00:56+02:00",
-          "Live": false,
-          "Duration": 3568,
-          "ShortDescriptionLine1": "Avery and Sharky: MK Rafi Ben Shatrit"
         },
         {
           "Title": "אופירה אוחנה סרי: לקראת עוד סופ\"ש של מחאות",
@@ -2266,6 +2267,19 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "הישראלים 27-12-26",
+          "StreamerId": "6b317ba06186e6a0502bbd99",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72491413714.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b317ba06186e6a0502bbd99",
+          "StreamUrls": [
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/e5e33c7e-39fc-471f-9b88-c949b319b421/hls/master.m3u8"
+          ],
+          "Date": "2026-12-27T20:57:04Z",
+          "Duration": "01:18:59",
+          "ShortDescriptionLine1": "The Israelis 12-27-26",
+          "ShortDescriptionLine2": "2026-12-27T20:57:04Z"
+        },
+        {
           "Title": "המהדורה המרכזית 27-12-26",
           "StreamerId": "6b3167b46186e6a0502b8d79",
           "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72489372719.jpg",
@@ -2394,19 +2408,6 @@
           "Duration": "00:53:25",
           "ShortDescriptionLine1": "The Arabists 24-12-26",
           "ShortDescriptionLine2": "2026-12-24T20:34:03Z"
-        },
-        {
-          "Title": "הישראלים 23-12-26",
-          "StreamerId": "6b2c33fd28b6a4f250c3f963",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72351553279.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b2c33fd28b6a4f250c3f963",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/3fbb0c42-91ad-44b9-a5e3-e7be9eefe612/hls/master.m3u8"
-          ],
-          "Date": "2026-12-23T20:50:05Z",
-          "Duration": "01:15:08",
-          "ShortDescriptionLine1": "The Israelis 12-23-26",
-          "ShortDescriptionLine2": "2026-12-23T20:50:05Z"
         }
       ]
     },
