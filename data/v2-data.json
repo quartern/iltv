@@ -1864,19 +1864,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "חמש עם רפי רשף: 27.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2026/12/27/Hamesh_271226_VOD_autoOrient_I_reduced.jpg",
+          "Title": "שש עם עודד בן עמי: 27.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "a151ed13926b2a10VgnVCM2000008c47fa13RCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-a151ed13926b2a1034.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-27T17:55:47+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Shesh with Oded Ben Ami: 27.12.26 [live]"
+        },
+        {
+          "Title": "חמש עם רפי רשף: 27.12.26",
+          "Poster": "https://img.mako.co.il/2026/12/27/Hamesh_271226_VOD_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/hamesh_rafi_2026/22872304/22872304_noAdds/22872304_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "ee7fed13926b2a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-ee7fed13926b2a1034.htm",
           "ShortDescriptionLine2": "7 hours of chaos in Ayalon: 37 police officers were injured",
           "Date": "2026-12-27T16:55:24+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 27.12.26 [live]"
+          "Live": false,
+          "Duration": 2549,
+          "ShortDescriptionLine1": "Five with Rafi Reshef: 27.12.26"
         },
         {
           "Title": "מהדורת היום: 27.12.26",
@@ -1975,20 +1989,6 @@
           "Live": false,
           "Duration": 2632,
           "ShortDescriptionLine1": "Seven with the Marciano Foundation: 24.12.26"
-        },
-        {
-          "Title": "שש עם עודד בן עמי: 24.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/24/Shesh_241226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/18shesh_vtr2_n20261224_v1/18shesh_vtr2_n20261224_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "592f0415bc6a2a10VgnVCM1000006375d3e7RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-592f0415bc6a2a1033.htm",
-          "ShortDescriptionLine2": "The Shin Bet's unusual announcement about the demonstrations",
-          "Date": "2026-12-24T17:55:39+02:00",
-          "Live": false,
-          "Duration": 2950,
-          "ShortDescriptionLine1": "Six with Oded Ben Ami: 12/24/26"
         },
         {
           "Title": "פגוש את העיתונות: 19.12.26",
@@ -2267,6 +2267,19 @@
       "Name": "i24 Hebrew - Latest shows",
       "Items": [
         {
+          "Title": "מהדורת 15 27-12-26",
+          "StreamerId": "6b3128e3549480189aaaf039",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72482715685.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b3128e3549480189aaaf039",
+          "StreamUrls": [
+            "https://i24israel-aws.vod.immergo.tv/transcoded/fc9fa456-3d5f-4592-b872-7849c5404c6c/hls/master.m3u8"
+          ],
+          "Date": "2026-12-27T15:04:03Z",
+          "Duration": "01:49:08",
+          "ShortDescriptionLine1": "15th edition 12-27-26",
+          "ShortDescriptionLine2": "2026-12-27T15:04:03Z"
+        },
+        {
           "Title": "מדברים חדשות 27-12-26",
           "StreamerId": "6b311390549480189aaabd1d",
           "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72480548120.jpg",
@@ -2369,19 +2382,6 @@
           "Duration": "00:49:21",
           "ShortDescriptionLine1": "7 Nadav Elimelech 12-24-26",
           "ShortDescriptionLine2": "2026-12-24T17:50:05Z"
-        },
-        {
-          "Title": "מהדורת 15 24-12-26",
-          "StreamerId": "6b2d553442a657913691acc6",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72381674879.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b2d553442a657913691acc6",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/e639b1ca-fa1e-46b3-bd95-7e240d27df37/hls/master.m3u8"
-          ],
-          "Date": "2026-12-24T17:24:04Z",
-          "Duration": "01:50:41",
-          "ShortDescriptionLine1": "15th edition 12-24-26",
-          "ShortDescriptionLine2": "2026-12-24T17:24:04Z"
         },
         {
           "Title": "מדד גלבוע 24-12-26",
