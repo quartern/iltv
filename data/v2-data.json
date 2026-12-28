@@ -1864,19 +1864,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "המהדורה המרכזית: 28.12.26 [live]",
+          "Title": "המהדורה המרכזית: 28.12.26",
           "Poster": "https://img.mako.co.il/2026/12/28/Mahadura_Merkazit_281226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22872323/22872323_noAdds/22872323_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "e72e966838bb2a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-e72e966838bb2a1034.htm",
           "ShortDescriptionLine2": "What is behind Eisenkot's unusual warning?",
           "Date": "2026-12-28T19:52:08+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "The main edition: 28.12.26 [live]"
+          "Live": false,
+          "Duration": 4830,
+          "ShortDescriptionLine1": "The main edition: 28.12.26"
         },
         {
           "Title": "שבע עם קרן מרציאנו: 28.12.26",
@@ -1970,7 +1969,7 @@
           ],
           "StreamerId": "b1396876cd6a2a10VgnVCM1000006375d3e7RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/saturday_at_5-2026/8724c76808c02a10/VOD-b1396876cd6a2a1033.htm",
-          "ShortDescriptionLine2": "The late Tamir Nimrod was probably killed by an IDF attack",
+          "ShortDescriptionLine2": "The late Tamir Nimrod was apparently killed by an IDF attack",
           "Date": "2026-12-26T16:58:29+02:00",
           "Live": false,
           "Duration": 2812,
