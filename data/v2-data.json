@@ -1921,18 +1921,19 @@
           "ShortDescriptionLine1": "Five with Rafi Reshef: 28.12.26"
         },
         {
-          "Title": "מהדורת היום: 28.12.26",
+          "Title": "מהדורת היום: 28.12.26 [live]",
           "Poster": "https://img.mako.co.il/2026/12/28/Madurat_Hayom_281226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadurat_hayom_2026/22872333/22872333_noAdds/22872333_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
+            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
           ],
           "StreamerId": "a43d1939d5bb2a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/early_edition-2026/61c04a0057c02a10/VOD-a43d1939d5bb2a1034.htm",
           "ShortDescriptionLine2": "Trump surprised the world and attacked Cuba",
           "Date": "2026-12-28T15:00:15+02:00",
-          "Live": false,
-          "Duration": 5594,
-          "ShortDescriptionLine1": "Today's edition: 28.12.26"
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Today's edition: 28.12.26 [live]"
         },
         {
           "Title": "חדשות סוף השבוע: 26.12.26",
@@ -2269,15 +2270,28 @@
         {
           "Title": "בורר המסעדות אורי גבריאל באוקוקו: \"בקיץ שמונה, בחורף חמש\"",
           "StreamerId": "6b32adb9402baca59d9cd8b5",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/api-uploaded/WILDMOKA_72523545881.jpg",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72523545881.jpg",
           "EpisodeUrl": "https://video.i24news.tv/vod/6b32adb9402baca59d9cd8b5",
           "StreamUrls": [
-            "https://i24israel-aws.vod.immergo.tv/transcoded/4bf66652-d749-423b-961b-a95f5c5b8876/hls/master.m3u8"
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/4bf66652-d749-423b-961b-a95f5c5b8876/hls/master.m3u8"
           ],
           "Date": "2026-12-28T18:43:05Z",
           "Duration": "00:03:30",
           "ShortDescriptionLine1": "Restaurant selector Uri Gabriel Baukoko: \"Eight in the summer, five in the winter\"",
           "ShortDescriptionLine2": "2026-12-28T18:43:05Z"
+        },
+        {
+          "Title": "7 עם נוה דרומי 28-12-26",
+          "StreamerId": "6b32ab057560c116edddcc12",
+          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72523184127.jpg",
+          "EpisodeUrl": "https://video.i24news.tv/vod/6b32ab057560c116edddcc12",
+          "StreamUrls": [
+            "https://i24israel.vod.immergo.tv/i24israel/transcoded/c28918df-60c7-4f3b-8051-220b82a526c0/hls/master.m3u8"
+          ],
+          "Date": "2026-12-28T18:31:33Z",
+          "Duration": "00:50:32",
+          "ShortDescriptionLine1": "7 with southern Neve 28-12-26",
+          "ShortDescriptionLine2": "2026-12-28T18:31:33Z"
         },
         {
           "Title": "נציג משרתי המילואים נגד ועדת שקדי: \"צה\"ל עוד רגע קורס\"",
@@ -2330,19 +2344,6 @@
           "Duration": "01:31:50",
           "ShortDescriptionLine1": "The main edition 12-27-26",
           "ShortDescriptionLine2": "2026-12-27T19:32:04Z"
-        },
-        {
-          "Title": "7 נוה דרומי 27-12-26",
-          "StreamerId": "6b3153511ab9af76f9dc9c69",
-          "Poster": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72487145729.jpg",
-          "EpisodeUrl": "https://video.i24news.tv/vod/6b3153511ab9af76f9dc9c69",
-          "StreamUrls": [
-            "https://i24israel.vod.immergo.tv/i24israel/transcoded/eccbd7c6-67b6-41f9-95c5-43f265350f7b/hls/master.m3u8"
-          ],
-          "Date": "2026-12-27T18:05:05Z",
-          "Duration": "00:49:57",
-          "ShortDescriptionLine1": "7 Southern Neve 27-12-26",
-          "ShortDescriptionLine2": "2026-12-27T18:05:05Z"
         },
         {
           "Title": "מדברים חדשות 27-12-26",
