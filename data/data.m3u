@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-28 13:05
+# Last updated: 2026-12-28 13:27
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -436,6 +436,9 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_92xdxr
 #EXTINF:3203 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1789586279/uploads/2026/905360797.jpg" group-title="Reshet 13 Specials",המקור VOD | פרק 8: ויקטורי - המחיר האמיתי
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_ur3zopwg/flavorIds/1_1n8tndte,1_olwqo5me,1_r5ikafje,1_ipx2uwvp,1_drzch8nt,1_7d4aj16n/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
+#EXTINF:0 tvg-logo="https://img.mako.co.il/2021/11/07/merkazit_HD_ulpan_hands_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה המרכזית: 28.12.26 [live]
+https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai
+
 #EXTINF:2599 tvg-logo="https://img.mako.co.il/2026/02/08/7keren_i_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",שבע עם קרן מרציאנו: 28.12.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/Seven_With_Keren/22872322/22872322_noAdds/22872322_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
@@ -517,6 +520,9 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 #EXTINF:3442 tvg-logo="https://img.mako.co.il/2025/12/04/Hasifa6_01_041225_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",חשיפה: שי-לי עטרי שוברת שתיקה
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Hassifa/S06/Hasifa6_01_041225_VOD_jhg891/Hasifa6_01_041225_VOD_jhg891_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
+#EXTINF:00:06:35 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72522382121.jpg" group-title="i24 Hebrew - Latest shows",נציג משרתי המילואים נגד ועדת שקדי: "צה"ל עוד רגע קורס"
+https://i24israel.vod.immergo.tv/i24israel/transcoded/84b2fbdc-5536-468b-9878-739cb4c3369a/hls/master.m3u8
+
 #EXTINF:00:08:36 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72521960279.jpg" group-title="i24 Hebrew - Latest shows",סמוטריץ': "נתתי לשרה אבישר כלכלה מצוינת, במצב יד ראשונה מרופא"
 https://i24israel.vod.immergo.tv/i24israel/transcoded/1bdebb76-47ee-49a5-b728-c20812a03a5d/hls/master.m3u8
 
@@ -531,9 +537,6 @@ https://i24israel.vod.immergo.tv/i24israel/transcoded/eccbd7c6-67b6-41f9-95c5-43
 
 #EXTINF:01:03:24 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72485680716.jpg" group-title="i24 Hebrew - Latest shows",מדד גלבוע 27-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/b806fb5c-7598-43b0-b5c2-e88914f17a4d/hls/master.m3u8
-
-#EXTINF:01:49:08 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72482715685.jpg" group-title="i24 Hebrew - Latest shows",מהדורת 15 27-12-26
-https://i24israel.vod.immergo.tv/i24israel/transcoded/fc9fa456-3d5f-4592-b872-7849c5404c6c/hls/master.m3u8
 
 #EXTINF:01:58:30 tvg-logo="https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72480548120.jpg" group-title="i24 Hebrew - Latest shows",מדברים חדשות 27-12-26
 https://i24israel.vod.immergo.tv/i24israel/transcoded/74fa1276-3f09-4efd-987e-4a3c99dd14de/hls/master.m3u8
