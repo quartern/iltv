@@ -1864,19 +1864,33 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "חמש עם רפי רשף: 31.12.26 [live]",
-          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "Title": "שש עם עודד בן עמי: 31.12.26 [live]",
+          "Poster": "https://img.mako.co.il/2021/11/07/shesh_HD_ulpan_autoOrient_I_reduced.jpg",
           "StreamUrls": [
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
             "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+          ],
+          "StreamerId": "cd551b870fac2a10VgnVCM2000008c47fa13RCRD",
+          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-cd551b870fac2a1034.htm",
+          "ShortDescriptionLine2": "Today's events",
+          "Date": "2026-12-31T17:55:11+02:00",
+          "Live": true,
+          "Duration": 0,
+          "ShortDescriptionLine1": "Shesh with Oded Ben Ami: 31.12.26 [live]"
+        },
+        {
+          "Title": "חמש עם רפי רשף: 31.12.26",
+          "Poster": "https://img.mako.co.il/2021/11/07/five_red_hd_autoOrient_I_reduced.jpg",
+          "StreamUrls": [
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/hamesh_rafi_2026/22872423/22872423_noAdds/22872423_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "d39f1b870fac2a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/rafi_reshef-2026/6bf24a0057c02a10/VOD-d39f1b870fac2a1034.htm",
           "ShortDescriptionLine2": "Today's events",
           "Date": "2026-12-31T16:55:20+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "Five with Rafi Reshef: 31.12.26 [live]"
+          "Live": false,
+          "Duration": 2415,
+          "ShortDescriptionLine1": "Five with Rafi Reshef: 31.12.26"
         },
         {
           "Title": "מהדורת היום: 31.12.26",
@@ -1919,20 +1933,6 @@
           "Live": false,
           "Duration": 2502,
           "ShortDescriptionLine1": "Seven with the Marciano Foundation: 30.12.26"
-        },
-        {
-          "Title": "שש עם עודד בן עמי: 30.12.26",
-          "Poster": "https://img.mako.co.il/2026/12/30/Shesh_301226_VOD_autoOrient_I_reduced.jpg",
-          "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/12/18yuna_vtr2_n20261230_v1/18yuna_vtr2_n20261230_v1_,850,.mp4.csmil/master.m3u8?rv=akamai"
-          ],
-          "StreamerId": "c9f2308f8b5c2a10VgnVCM2000008c47fa13RCRD",
-          "EpisodeUrl": "//mako-vod-channel2-news/oded_ben_ami-2026/89844a0057c02a10/VOD-c9f2308f8b5c2a1034.htm",
-          "ShortDescriptionLine2": "The attack on the IDF shipment deep in Lebanon: new details",
-          "Date": "2026-12-30T17:55:22+02:00",
-          "Live": false,
-          "Duration": 2951,
-          "ShortDescriptionLine1": "Six with Oded Ben Ami: 12/30/26"
         },
         {
           "Title": "חדשות סוף השבוע: 26.12.26",
