@@ -1864,19 +1864,18 @@
       "Name": "N12 (News) - Latest shows",
       "Items": [
         {
-          "Title": "המהדורה המרכזית: 31.12.26 [live]",
+          "Title": "המהדורה המרכזית: 31.12.26",
           "Poster": "https://img.mako.co.il/2026/12/31/Madura_Merkazit_311226_VOD_autoOrient_I_reduced.jpg",
           "StreamUrls": [
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai",
-            "https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8?b-in-range=0-800?rv=akamai"
+            "https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/recording/mahadura_merkazit/22872411/22872411_noAdds/22872411_noAdds_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai"
           ],
           "StreamerId": "94be0c5c8fac2a10VgnVCM2000008c47fa13RCRD",
           "EpisodeUrl": "//mako-vod-channel2-news/main-newscast-2026/3dd64a0057c02a10/VOD-94be0c5c8fac2a1034.htm",
           "ShortDescriptionLine2": "Record vigilance in Israel",
           "Date": "2026-12-31T19:52:44+02:00",
-          "Live": true,
-          "Duration": 0,
-          "ShortDescriptionLine1": "The main edition: 31.12.26 [live]"
+          "Live": false,
+          "Duration": 4710,
+          "ShortDescriptionLine1": "The main edition: 31.12.26"
         },
         {
           "Title": "שבע עם קרן מרציאנו: 31.12.26",
