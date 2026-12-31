@@ -1,5 +1,5 @@
 #EXTM3U
-# Last updated: 2026-12-31 15:52
+# Last updated: 2026-12-31 16:09
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/images/posters/ipbc_tv_11.png" group-title="Main TV",Israeli Public Broadcasting Corporation - Kan 11
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
@@ -154,6 +154,9 @@ https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2257912/LIBCODE
 #EXTINF:5745 tvg-logo="https://raw.githubusercontent.com/quartern/iltv/develop/cache/kan1080689/poster" group-title="11 News - Latest shows",שלוש עם קרן רפאלי לנץ | 23.07.26
 https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2228456/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
 
+#EXTINF:5381 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1738416226/uploads/2025/904443488.jpg" group-title="13 News - Latest shows",המהדורה המרכזית 31.12.26 - המהדורה המלאה
+https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_prmfta66/flavorIds/1_bdp4xoqz,1_qp1auhnm,1_sckk4rjj,1_9ulmnc0b,1_w3vjavfq,1_2zvy0kjw/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
+
 #EXTINF:2363 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1762690887/uploads/2025/904840631.webp" group-title="13 News - Latest shows",אזור בחירה 31.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_77ajb3m1/flavorIds/1_22og6kjp,1_dnr4sgbg,1_5gmbjs68,1_3ailpnbj,1_rugs7ez7,1_c7po96k6/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
@@ -168,9 +171,6 @@ https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_845jgc
 
 #EXTINF:1739 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1749117440/uploads/2025/904611810.jpg" group-title="13 News - Latest shows",היום שהיה 30.12.26 - התכנית המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_k2d1yriw/flavorIds/1_dahy615d,1_xp1unjbm,1_1ksoyeif,1_jbln4zqy,1_90t1qk9h,1_cc8djyi4/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
-
-#EXTINF:4745 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1738416226/uploads/2025/904443488.jpg" group-title="13 News - Latest shows",המהדורה המרכזית 30.12.26 - המהדורה המלאה
-https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_a0qugd8f/flavorIds/1_55oiesc4,1_l6e5iex4,1_omiv5576,1_ckivmxvo,1_bjedt5ib,1_ck09r98p/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
 
 #EXTINF:4366 tvg-logo="https://media3.reshet.tv/image/upload/t_grid-item-large/v1738415994/uploads/2025/904443479.jpg" group-title="13 News - Latest shows",מהדורת השבת 26.12.26 - המהדורה המלאה
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_zf1ynt64/flavorIds/1_2iwtcrc6,1_yxwclqxc,1_hdov5zvh,1_s4oqz1rk/deliveryProfileId/18022/protocol/https/format/applehttp/a.m3u8
@@ -469,8 +469,14 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_
 #EXTINF:901 tvg-logo="https://img.mako.co.il/2026/07/18/Hamahdura_Zeira_180727_VOD_autoOrient_I_reduced.jpg" group-title="N12 (News) - Latest shows",המהדורה הצעירה: 18.07.26
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/SHORT/CH22_NEWS/2026/07/tzeiraa_vtr2_n20260714_v1/tzeiraa_vtr2_n20260714_v1_,850,.mp4.csmil/master.m3u8?rv=akamai
 
+#EXTINF:0 tvg-logo="https://img.mako.co.il/2025/08/27/DohMazav2025_X5_autoOrient_I_reduced.jpg" group-title="+12 Specials",דוח מצב עם עינב וירון: הכוננות והאפשרות לתקיפה [live]
+https://calm-shore-89667.herokuapp.com/mako/mako-streaming.akamaized.net/direct/hls/live/20000821/k12ni-bu/index.m3u8?b-in-range=0-800?rv=akamai
+
 #EXTINF:3854 tvg-logo="https://img.mako.co.il/2026/12/31/Nesli_Yoav_311226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",נסלי ויואב: לקראת המחאות נגד הממשלה
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Nesli_Yoav/2026/December/Nesli_Yoav_311226_VOD_sds652/Nesli_Yoav_311226_VOD_sds652_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
+
+#EXTINF:7556 tvg-logo="https://img.mako.co.il/2026/12/31/Hadshot_Haboker_311226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",חדשות הבוקר עם ניב רסקין: נערכים לסבב נוסף
+https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Hadshot_Haboker/2026/December/Hadshot_Haboker_311226_VOD_ty43/Hadshot_Haboker_311226_VOD_ty43_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:2444 tvg-logo="https://img.mako.co.il/2026/12/30/Bizman_Sheavadetem_301226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: התחזיות לשנת 2027 - חלק א׳
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_301226_VOD_chg154/Bizman_Sheavadetem_301226_VOD_chg154_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
@@ -480,9 +486,6 @@ https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/
 
 #EXTINF:5539 tvg-logo="https://img.mako.co.il/2026/12/25/Ofira_Ohana_Sery_251226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",אופירה אוחנה סרי: לקראת עוד סופ"ש של מחאות
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Ofira_Ohana_Sery/2026/December/Ofira_Ohana_Sery_251226_VOD_aun382/Ofira_Ohana_Sery_251226_VOD_aun382_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
-
-#EXTINF:2134 tvg-logo="https://img.mako.co.il/2026/12/25/Doh_Matzav_241226_ziv_autoOrient_I_reduced.jpg" group-title="+12 Specials",דוח מצב עם עינב וירון: דוח מצב
-https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Doh_Matzav/2026/December/Doh_Matzav_241226_VOD_fdg345/Doh_Matzav_241226_VOD_fdg345_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
 
 #EXTINF:3094 tvg-logo="https://img.mako.co.il/2026/12/23/Bizman_Sheavadetem_231226_VOD_autoOrient_I_reduced.jpg" group-title="+12 Specials",בזמן שעבדתם: פרסי השנה 2026
 https://calm-shore-89667.herokuapp.com/mako/mako-vod.akamaized.net/i/VOD/KESHET/Bizman_Sheavadetem/2026/December/Bizman_Sheavadetem_231226_VOD_hgf254/Bizman_Sheavadetem_231226_VOD_hgf254_,550,850,1400,2200,.mp4.csmil/master.m3u8?rv=akamai
